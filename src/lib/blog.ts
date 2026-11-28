@@ -22,6 +22,136 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "interior-design-firm-website-india",
+    "title": "Website for Interior Design Firms: A Guide",
+    "excerpt": "What an interior design studio's website needs to win enquiries: a strong portfolio, clear services, project stories and an easy consultation form.",
+    "description": "A guide for interior designers in Hyderabad and India on building a website that shows your portfolio, explains your services and brings consultation leads.",
+    "date": "2026-11-28",
+    "readTime": "6 min read",
+    "category": "Web Development",
+    "service": "web-development",
+    "image": "/blog-covers/interior-design-firm-website-india.jpg",
+    "keywords": [
+      "interior design website India",
+      "interior designer website Hyderabad",
+      "interior design portfolio website",
+      "home interior consultation leads",
+      "website for interior design studio"
+    ],
+    "takeaways": [
+      "For an interior design firm, the portfolio is the website's most important section.",
+      "Group projects by type, such as homes, offices and retail, so visitors find relevant work fast.",
+      "Short project stories with the brief, the approach and photos build more trust than images alone.",
+      "A simple consultation form with property type, location and timeline brings better leads.",
+      "Fast-loading, well-compressed images matter because most visitors browse on their phones."
+    ],
+    "content": [
+      "An interior design firm's website has one main job: show your work well enough that a homeowner or business wants to talk to you. Most clients decide by looking at past projects, so the site should be built around a clear, fast portfolio and an easy way to request a consultation.",
+      "## Who this is for",
+      "This guide suits interior design studios, turnkey interior companies, modular kitchen and wardrobe businesses, and freelance designers who want more direct enquiries instead of relying only on referrals and listing sites.",
+      "## Start with the portfolio",
+      "Show your best projects first, not every project. Group them by type, such as apartments, villas, offices, restaurants and retail, so a visitor can jump to work like theirs. Each project should open into its own page with several good photos.",
+      "## Tell short project stories",
+      "A gallery shows how a space looks. A short story explains why it works. For each featured project, add the client's brief, the main challenges, what you changed and the final result. This shows your thinking, which is what clients are really hiring you for.",
+      "## Explain your services clearly",
+      "Visitors often do not know the difference between design-only, design and execution, or full turnkey work. List what each service includes, what the client is responsible for and how the process runs from first meeting to handover.",
+      "## Show your process",
+      "A simple step-by-step section, such as consultation, site visit, concept, 3D views, execution and handover, makes the project feel manageable. It also answers many questions before the first call.",
+      "## Make enquiries easy",
+      "Use a short consultation form that asks for property type, location, approximate size, budget range and when they want to start. These answers help your team prioritise and prepare for the first conversation. Show the form on every project page, not only on the contact page.",
+      "## Keep images sharp but fast",
+      "Interior photos are large files, and most visitors browse on mobile. Compress and resize images, load them as the visitor scrolls and use modern formats. A slow portfolio loses visitors before they see your best work.",
+      "## Help people find you locally",
+      "Create pages for the areas you serve, keep your Google Business Profile updated with recent project photos and use clear page titles such as \"Interior designers in Hyderabad\". Real reviews from past clients, shown with their permission, also help.",
+      "## Useful extras",
+      "Depending on your business, you might add a before-and-after slider, a materials or style guide, a simple cost-planning questionnaire or a client area where customers can see designs and updates during the project.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies designs and builds websites for service businesses, including portfolio-led sites for design and architecture firms. We plan the structure around your projects, set up enquiry forms that capture the details your team needs and keep the site fast and easy to update. Contact us to discuss your studio's website."
+    ],
+    "faqs": [
+      {
+        "question": "How many projects should we show on our website?",
+        "answer": "Quality matters more than quantity. Start with your strongest projects in each category and add more as you complete new work you are proud of."
+      },
+      {
+        "question": "Should we show prices on our interior design website?",
+        "answer": "Many firms avoid fixed prices because every project is different. You can explain what affects cost and ask for a budget range in the enquiry form instead."
+      },
+      {
+        "question": "Can we update the portfolio ourselves?",
+        "answer": "Yes. The site can include a simple admin area where your team adds new projects, photos and descriptions without technical help."
+      },
+      {
+        "question": "Do we need a separate page for each project?",
+        "answer": "It helps. Individual project pages let you tell the story behind the work and give search engines more useful pages to show for related searches."
+      }
+    ]
+  },
+  {
+    "slug": "ai-internal-knowledge-assistant-employees-india",
+    "title": "AI Knowledge Assistant for Your Team: A Guide",
+    "excerpt": "How an internal AI assistant helps employees find answers in company policies, SOPs and documents quickly, and how to set one up safely.",
+    "description": "A guide for Indian businesses on internal AI knowledge assistants that answer staff questions from your own policies, SOPs and documents, with access controls.",
+    "date": "2026-11-28",
+    "readTime": "6 min read",
+    "category": "AI",
+    "service": "ai-development",
+    "image": "/blog-covers/ai-internal-knowledge-assistant-employees-india.jpg",
+    "keywords": [
+      "AI knowledge assistant for employees",
+      "internal AI chatbot India",
+      "AI for company SOPs and policies",
+      "enterprise knowledge search Hyderabad",
+      "custom AI assistant development"
+    ],
+    "takeaways": [
+      "An internal AI assistant answers staff questions using your own documents, not the open internet.",
+      "Good answers depend on clean, up-to-date source documents, so start by organising them.",
+      "Answers should link back to the source document so staff can check them.",
+      "Access controls make sure people only see information they are allowed to see.",
+      "Start with one team, such as HR or operations, then expand once answers are reliable."
+    ],
+    "content": [
+      "An internal AI knowledge assistant is a chat tool for your employees that answers questions using your company's own documents, such as HR policies, SOPs, product manuals and process guides. Instead of searching folders or asking a colleague, staff type a question and get a short answer with a link to the source.",
+      "## Who needs it",
+      "It is useful for growing teams where the same questions keep coming up: leave rules, reimbursement steps, onboarding tasks, product details or how to handle a specific customer request. It also helps when knowledge sits with a few senior people and new staff depend on them for every answer.",
+      "## How it works",
+      "Your documents are processed and indexed so the assistant can find the most relevant passages for a question. It then writes a short answer based only on those passages and shows which document it came from. If it cannot find a clear answer, it should say so rather than guess.",
+      "## Start with your documents",
+      "The assistant is only as good as the content behind it. Before building, collect the documents you want it to use, remove old versions and fix conflicting rules. Assign an owner for each area, such as HR or operations, who keeps their documents current.",
+      "## Show sources with every answer",
+      "Each answer should link to the document or section it used. This lets staff confirm important details, builds trust in the tool and makes it easy to spot when a source document needs updating.",
+      "## Control who sees what",
+      "Not every employee should see every document. Salary structures, management notes or client contracts may be limited to certain roles. The assistant should respect the same access rules as your file system or HR software.",
+      "## Where staff can use it",
+      "The assistant can sit inside your intranet, HR portal or internal software, or as a simple web page your team signs in to. Some businesses also connect it to the chat tools their teams already use every day.",
+      "## Keep it accurate over time",
+      "Track which questions get asked, which answers staff mark as unhelpful and which questions have no good source. This shows where documents are missing or unclear, so the assistant keeps getting better.",
+      "## Start small",
+      "Begin with one area, such as HR policies or onboarding, and a small group of users. Once answers are reliable and people use it, add more teams and documents.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom AI solutions for businesses, including internal assistants that work with your own documents and access rules. We help you organise the source content, set up the assistant where your team already works and add feedback tracking so answers stay accurate. Contact us to discuss an AI assistant for your team."
+    ],
+    "faqs": [
+      {
+        "question": "Will the AI assistant share our documents outside the company?",
+        "answer": "It should not. The assistant can be set up so your documents are used only to answer your team's questions, with sign-in and access controls on who can use it."
+      },
+      {
+        "question": "What happens if the assistant does not know the answer?",
+        "answer": "A well-built assistant should say it could not find an answer and point the employee to the right person or team, rather than making something up."
+      },
+      {
+        "question": "Which documents can it work with?",
+        "answer": "Common formats such as PDFs, Word files, spreadsheets and internal web pages can usually be used. Scanned documents may need text extraction first."
+      },
+      {
+        "question": "How do we keep its answers up to date?",
+        "answer": "When a source document is updated, the assistant is refreshed to use the new version. Assigning an owner for each document area keeps this regular."
+      }
+    ]
+  },
+  {
     "slug": "warehouse-management-system-india",
     "title": "Warehouse Management Software: A Guide",
     "excerpt": "How warehouse management software helps Indian distributors and sellers track stock by location, pick and pack orders faster and reduce dispatch errors.",
