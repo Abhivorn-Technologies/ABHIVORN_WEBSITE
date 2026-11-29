@@ -22,6 +22,132 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "milk-subscription-delivery-app-india",
+    "title": "Milk & Daily Subscription Delivery App Guide",
+    "excerpt": "How a subscription delivery app helps dairies and daily-needs sellers manage recurring orders, delivery routes, pauses and monthly billing.",
+    "description": "A guide for dairies and daily-needs sellers in Hyderabad and India on subscription delivery apps: recurring orders, routes, pauses, wallets and monthly bills.",
+    "date": "2026-11-29",
+    "readTime": "6 min read",
+    "category": "Mobile Apps",
+    "service": "mobile-app-development",
+    "image": "/blog-covers/milk-subscription-delivery-app-india.jpg",
+    "keywords": [
+      "milk delivery app development India",
+      "subscription delivery app Hyderabad",
+      "dairy delivery app",
+      "daily essentials subscription app",
+      "recurring order delivery software"
+    ],
+    "takeaways": [
+      "Subscription apps handle repeat daily or weekly orders without customers ordering each time.",
+      "Customers should be able to pause, skip or change quantities easily before a daily cut-off.",
+      "Route sheets for delivery staff are generated from the next day's confirmed orders.",
+      "Prepaid wallets or monthly bills reduce cash handling at the doorstep.",
+      "Start with subscriptions, routes and billing, then add extra products and offers."
+    ],
+    "content": [
+      "A subscription delivery app lets customers set up repeat orders, such as one litre of milk every morning, and get them delivered automatically. It suits dairies, milk vendors, bakeries, water can suppliers and daily essentials sellers who deliver the same items to the same homes most days.",
+      "## Why a regular ordering app is not enough",
+      "Normal shopping apps expect a new order every time. Subscription businesses work differently: the order repeats, and what changes is the occasional pause, extra quantity or holiday. The app needs to treat the repeat schedule as the default and make changes easy.",
+      "## Core features for customers",
+      "Customers should be able to choose products, quantities and delivery days, then pause for travel, skip a single day or add extra items for tomorrow. A clear daily cut-off time, for example late evening for next-morning delivery, keeps the next day's plan reliable.",
+      "## Wallets and monthly billing",
+      "Many subscription businesses use a prepaid wallet that is deducted after each delivery, with reminders when the balance runs low. Others prefer a monthly bill. Either way, customers should see a day-by-day record of what was delivered and charged.",
+      "## Routes for delivery staff",
+      "After the cut-off, the system builds the next day's delivery list for each route, grouped by area and in a sensible order. Delivery staff use a simple app to mark each delivery as done, missed or returned, which updates customer records and billing.",
+      "## Admin dashboard",
+      "The business owner needs a view of total quantity required for tomorrow, active and paused subscriptions, wallet balances, pending payments and route performance. This helps with ordering stock from suppliers and avoiding waste.",
+      "## Handling common problems",
+      "Plan for missed deliveries, customers who are not home, product shortages and price changes. The app should record each case clearly and adjust the bill so customers trust the records.",
+      "## Growing beyond milk",
+      "Once subscriptions run smoothly, many businesses add related products such as curd, paneer, bread, eggs or groceries as one-time add-ons to the regular delivery.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds mobile apps and admin systems for delivery businesses, including subscription, route and billing features. We start with the way your deliveries already run and design the app around your cut-off times, routes and payment methods. Contact us to discuss a subscription delivery app."
+    ],
+    "faqs": [
+      {
+        "question": "Can customers pause their milk delivery from the app?",
+        "answer": "Yes. Customers can pause for a date range, skip a single day or change quantities, as long as they do it before the daily cut-off time you set."
+      },
+      {
+        "question": "Do we need a separate app for delivery staff?",
+        "answer": "It helps. A simple delivery app shows each person their route and lets them mark deliveries, which keeps customer bills accurate."
+      },
+      {
+        "question": "Can the app support both prepaid and monthly billing?",
+        "answer": "Yes. You can offer a prepaid wallet, a monthly bill or both, depending on how your customers prefer to pay."
+      },
+      {
+        "question": "Is this only for milk delivery?",
+        "answer": "No. The same model works for water cans, bread, newspapers, flowers and other items that are delivered on a regular schedule."
+      }
+    ]
+  },
+  {
+    "slug": "quotation-estimate-software-business-india",
+    "title": "Quotation & Estimate Software: A Guide",
+    "excerpt": "How quotation software helps contractors, manufacturers and service firms send accurate quotes faster, track follow-ups and convert approved quotes into orders.",
+    "description": "A guide for Indian businesses on quotation and estimate software: price lists, templates, approvals, follow-ups and turning approved quotes into orders.",
+    "date": "2026-11-29",
+    "readTime": "6 min read",
+    "category": "Custom Software",
+    "service": "custom-software-development",
+    "image": "/blog-covers/quotation-estimate-software-business-india.jpg",
+    "keywords": [
+      "quotation software India",
+      "estimate software for contractors",
+      "quotation management system Hyderabad",
+      "sales quote tracking software",
+      "custom quotation software"
+    ],
+    "takeaways": [
+      "Quotation software builds quotes from a central price list, which reduces pricing mistakes.",
+      "Templates with your terms, taxes and branding make every quote look consistent.",
+      "Discount limits and manager approvals protect margins.",
+      "Follow-up reminders and status tracking stop quotes from being forgotten.",
+      "Approved quotes can convert straight into orders or invoices without retyping."
+    ],
+    "content": [
+      "Quotation software helps a business prepare, send and track price quotes in one place. Instead of copying old Word or Excel files, the sales team picks items from a price list, adds quantities and terms, and sends a clean quote in minutes.",
+      "## Who needs it",
+      "It is useful for contractors, interior and fabrication firms, manufacturers, distributors, event companies and service businesses that send many quotes, especially when prices, materials or options change often.",
+      "## Central price list",
+      "All products, services, materials and labour rates live in one list that managers keep updated. Quotes pull prices from this list, so the team does not use old rates by mistake.",
+      "## Templates and taxes",
+      "Each quote uses a standard layout with your logo, terms, validity period, payment conditions and tax details. Different templates can be used for different types of work or customers.",
+      "## Options and versions",
+      "Customers often ask for changes. The system should keep each revision of a quote, show what changed and allow optional items so the customer can compare choices.",
+      "## Discounts and approvals",
+      "You can set discount limits for each salesperson. If a quote goes above that limit, it is sent to a manager for approval before it reaches the customer.",
+      "## Follow-ups and tracking",
+      "Every quote has a status such as draft, sent, under discussion, approved or lost. Reminders prompt the team to follow up, and reports show which quotes are pending and why deals are lost.",
+      "## From quote to order",
+      "When a customer approves, the quote can become a sales order, work order or invoice in one step. This removes retyping and keeps the price the customer agreed to.",
+      "## Connecting with other systems",
+      "Quotation software can link with your CRM for customer details and with billing or inventory systems for stock and invoices, depending on what those systems allow.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom business software, including quotation and estimate systems shaped around how your team prices work. We set up price lists, templates, approvals and follow-up tracking, and connect them with the tools you already use. Contact us to discuss quotation software for your business."
+    ],
+    "faqs": [
+      {
+        "question": "Can quotes be sent to customers by email from the software?",
+        "answer": "Yes. Quotes can be generated as PDFs and emailed directly, with a record of when each quote was sent."
+      },
+      {
+        "question": "Can it handle complex pricing like materials plus labour?",
+        "answer": "Yes. Custom quotation software can calculate prices from materials, labour, measurements or other rules that match how your business prices work."
+      },
+      {
+        "question": "Will we lose old quotes if a customer asks for changes?",
+        "answer": "No. Each revision is saved as a version, so you can see what was offered earlier and what changed."
+      },
+      {
+        "question": "Can an approved quote become an invoice?",
+        "answer": "Yes. Approved quotes can be converted into orders or invoices, either in the same system or by sending them to your billing software."
+      }
+    ]
+  },
+  {
     "slug": "interior-design-firm-website-india",
     "title": "Website for Interior Design Firms: A Guide",
     "excerpt": "What an interior design studio's website needs to win enquiries: a strong portfolio, clear services, project stories and an easy consultation form.",
