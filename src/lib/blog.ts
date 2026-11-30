@@ -22,6 +22,134 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "ca-accounting-firm-website-india",
+    "title": "Website for CA & Accounting Firms: A Guide",
+    "excerpt": "What a chartered accountant or accounting firm's website needs: clear services, trust signals, compliance reminders and a secure way for clients to share documents.",
+    "description": "A guide for CA and accounting firms in Hyderabad and India on building a website that explains services, builds trust and brings consultation enquiries.",
+    "date": "2026-11-30",
+    "readTime": "6 min read",
+    "category": "Web Development",
+    "service": "web-development",
+    "image": "/blog-covers/ca-accounting-firm-website-india.jpg",
+    "keywords": [
+      "CA firm website India",
+      "chartered accountant website Hyderabad",
+      "accounting firm website design",
+      "tax consultant website",
+      "client document upload portal"
+    ],
+    "takeaways": [
+      "Clients choose an accounting firm on trust, so the website should show who you are and what you handle.",
+      "List each service separately, such as GST, income tax, audit and company registration.",
+      "Simple guides and due-date reminders answer common questions and bring repeat visits.",
+      "A secure client area for document uploads is safer than sharing files over chat or email.",
+      "A short enquiry form that asks for the service needed and business type brings better leads."
+    ],
+    "content": [
+      "A website for a CA or accounting firm should do three things: explain the services you offer, show why clients can trust you and make it easy to ask for a consultation. Most people searching for an accountant want a specific service, such as GST filing or company registration, so the site should be organised around those needs.",
+      "## Who this is for",
+      "This guide suits chartered accountant practices, tax consultants, bookkeeping firms and company secretarial firms that want more direct enquiries and a more professional online presence.",
+      "## Give each service its own page",
+      "Create separate pages for services such as GST registration and returns, income tax filing, audit, bookkeeping, payroll compliance, company and LLP registration and advisory work. Each page should say who the service is for, what documents are usually needed and how the process works. This helps visitors and also helps search engines match your pages to specific searches.",
+      "## Build trust clearly",
+      "Introduce the partners and team with their qualifications and areas of focus. Mention the types of businesses you usually work with, and show real client feedback only with permission. Follow your professional body's rules on what a practice may say in public, and keep claims factual.",
+      "## Publish helpful guides",
+      "Short, plain articles on topics like document checklists, common filing mistakes or what changes for a new business help visitors and show your expertise. Keep them accurate and dated, and update them when rules change.",
+      "## Show upcoming due dates",
+      "A simple compliance calendar or due-date section gives clients a reason to return to your site. It can link to the relevant service page so visitors who need help can enquire directly.",
+      "## Offer a secure client area",
+      "Many firms still collect documents over chat apps and email. A client portal with sign-in lets clients upload files, see what is pending and download completed returns or reports. This keeps sensitive financial data in one controlled place.",
+      "## Make enquiries simple",
+      "Use a short form that asks for the service needed, business type, location and a convenient time to talk. Place it on every service page. These details help your team respond with the right person.",
+      "## Get found locally",
+      "Keep your Google Business Profile updated, use clear page titles such as \"CA firm in Hyderabad for GST and tax filing\" and make sure your office address and hours are consistent everywhere.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies designs and builds websites for professional service firms, including service pages, enquiry forms and secure client portals for document sharing. We plan the site around how your clients look for help and keep it easy for your team to update. Contact us to discuss your firm's website."
+    ],
+    "faqs": [
+      {
+        "question": "Can a CA firm advertise its services on a website?",
+        "answer": "A firm can usually share factual information about its services and team, but professional bodies have rules on promotion. Check the current guidelines that apply to your practice before publishing."
+      },
+      {
+        "question": "Is it safe for clients to upload documents on our website?",
+        "answer": "It can be, if the client area uses sign-in, encrypted connections, controlled access for staff and secure storage. This is generally safer than collecting documents over chat apps."
+      },
+      {
+        "question": "Should we publish tax guides on our website?",
+        "answer": "Yes, if you keep them accurate and updated. Helpful guides answer common questions, build trust and give people a reason to find and return to your site."
+      },
+      {
+        "question": "Can we update service pages and due dates ourselves?",
+        "answer": "Yes. The site can include a simple admin area so your team can edit pages, add articles and update due dates without technical help."
+      }
+    ]
+  },
+  {
+    "slug": "shift-scheduling-roster-software-india",
+    "title": "Shift Scheduling & Roster Software: A Guide",
+    "excerpt": "How shift scheduling software helps hospitals, retail, factories and service teams plan rosters, handle swaps and leave, and keep attendance and payroll accurate.",
+    "description": "A guide for Indian businesses on shift scheduling and roster software: planning shifts, swaps, leave, coverage rules and linking rosters with attendance.",
+    "date": "2026-11-30",
+    "readTime": "6 min read",
+    "category": "HRMS",
+    "service": "hrms-software-development",
+    "image": "/blog-covers/shift-scheduling-roster-software-india.jpg",
+    "keywords": [
+      "shift scheduling software India",
+      "employee roster software Hyderabad",
+      "shift management system",
+      "staff rota planning software",
+      "HRMS shift scheduling"
+    ],
+    "takeaways": [
+      "Shift software replaces spreadsheet rosters with a shared, always-current schedule.",
+      "Coverage rules make sure each shift has enough people with the right skills.",
+      "Staff can request swaps and leave in the app, with manager approval.",
+      "Linking rosters to attendance shows late arrivals, absences and overtime clearly.",
+      "Start with roster planning and approvals, then connect attendance and payroll."
+    ],
+    "content": [
+      "Shift scheduling software helps businesses plan who works when, share the roster with staff and handle changes like swaps and leave in one place. It suits any team that works in shifts, including hospitals, clinics, retail stores, restaurants, factories, warehouses, security services and support centres.",
+      "## The problem with spreadsheet rosters",
+      "Many teams plan shifts in a spreadsheet and share it as an image in a group chat. Every change means a new version, people miss updates and managers spend hours checking who is available. It is also hard to see later who actually worked which shift.",
+      "## Planning the roster",
+      "Managers create shift types, such as morning, evening and night, then assign staff for the week or month. Templates for repeating patterns, like rotating shifts, save time. The system should warn when someone is double-booked, on approved leave or working too many days in a row.",
+      "## Coverage and skill rules",
+      "Some shifts need a minimum number of people or specific roles, such as a pharmacist at a pharmacy counter or a senior nurse on a ward. Coverage rules highlight gaps before the roster is published.",
+      "## Swaps and leave requests",
+      "Staff should be able to view their shifts on their phones, request a swap with a colleague or apply for leave. Managers approve or reject in the app, and the roster updates automatically for everyone.",
+      "## Link with attendance",
+      "When the roster connects to attendance, through biometric devices, mobile check-in or another method you already use, the system can compare planned and actual hours. This shows late arrivals, missed shifts and overtime without manual checking.",
+      "## Feed payroll accurately",
+      "Night shift allowances, overtime and holiday work can be calculated from the approved roster and attendance records, then passed to payroll. This reduces disputes at month end.",
+      "## Reports for managers",
+      "Useful reports include hours worked by each person, overtime by team, unfilled shifts and leave patterns. These help with hiring decisions and fair distribution of difficult shifts.",
+      "## Start simple",
+      "Begin with shift planning, publishing and approvals for one location or team. Once staff are comfortable, connect attendance, payroll and more locations.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds HRMS and workforce software, including shift scheduling, attendance and leave modules shaped around how your teams work. We can build a standalone roster tool or add it to the HR systems you already use. Contact us to discuss shift scheduling for your business."
+    ],
+    "faqs": [
+      {
+        "question": "Can staff see their shifts on their phone?",
+        "answer": "Yes. Staff can view their upcoming shifts, get notified of changes and request swaps or leave from a mobile app or a mobile-friendly web page."
+      },
+      {
+        "question": "Can the software handle rotating shifts?",
+        "answer": "Yes. Repeating patterns such as weekly rotations between morning, evening and night shifts can be saved as templates and applied to the roster."
+      },
+      {
+        "question": "Does it work with our biometric attendance devices?",
+        "answer": "Often it can, depending on whether the device or its software allows data to be exported or connected. This is checked during planning."
+      },
+      {
+        "question": "Can it calculate overtime and night shift allowances?",
+        "answer": "Yes. The rules you follow for overtime and allowances can be set up so totals are calculated from approved rosters and attendance, then shared with payroll."
+      }
+    ]
+  },
+  {
     "slug": "milk-subscription-delivery-app-india",
     "title": "Milk & Daily Subscription Delivery App Guide",
     "excerpt": "How a subscription delivery app helps dairies and daily-needs sellers manage recurring orders, delivery routes, pauses and monthly billing.",
