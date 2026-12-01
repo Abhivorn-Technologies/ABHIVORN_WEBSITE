@@ -22,6 +22,134 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "physiotherapy-clinic-software-app-india",
+    "title": "Physiotherapy Clinic Software & App Guide",
+    "excerpt": "How physiotherapy clinics can use software and a patient app for appointments, treatment plans, home exercise programmes, progress notes and billing.",
+    "description": "A guide for physiotherapy clinics in Hyderabad and India on software and apps for bookings, treatment plans, home exercises, progress tracking and billing.",
+    "date": "2026-12-01",
+    "readTime": "6 min read",
+    "category": "Healthcare",
+    "service": "healthcare-software-development",
+    "image": "/blog-covers/physiotherapy-clinic-software-app-india.jpg",
+    "keywords": [
+      "physiotherapy clinic software India",
+      "physiotherapy app development Hyderabad",
+      "home exercise programme app",
+      "physio appointment booking software",
+      "rehabilitation clinic management system"
+    ],
+    "takeaways": [
+      "Physiotherapy care runs over many sessions, so software should track a full treatment plan, not single visits.",
+      "Session packages and recurring bookings reduce missed appointments and manual follow-up.",
+      "A home exercise app with clear instructions helps patients keep up between sessions.",
+      "Progress notes and simple outcome measures show patients how they are improving.",
+      "Patient health data needs sign-in, access controls and careful handling."
+    ],
+    "content": [
+      "Physiotherapy clinic software helps a clinic manage bookings, treatment plans, session notes, home exercises and billing in one place. Because most patients come for a series of sessions rather than one visit, the system should be built around the full course of treatment.",
+      "## Who this is for",
+      "This guide suits physiotherapy clinics, sports injury and rehabilitation centres, home-visit physiotherapists and hospitals with a physiotherapy department.",
+      "## Appointments and session packages",
+      "Patients often book a package of sessions. The software should let staff create a plan with a set number of sessions, book recurring slots, send reminders and track how many sessions are used or remaining. Separate calendars for each therapist and treatment room avoid double booking.",
+      "## Assessment and treatment plans",
+      "At the first visit, the therapist records the assessment, goals and planned treatment. Templates for common conditions, such as back pain, knee rehabilitation or post-surgery recovery, save time while still allowing notes specific to each patient.",
+      "## Session notes and progress",
+      "After each session, the therapist adds short notes on what was done and how the patient responded. Simple measures the clinic already uses, such as pain scores or range of movement, can be recorded over time and shown as a trend to the therapist and patient.",
+      "## Home exercise programmes",
+      "A patient app can show each person their assigned exercises with images or short videos, the number of sets and repetitions, and reminders. Patients can mark exercises as done or report pain, which gives the therapist useful information before the next session.",
+      "## Home visits",
+      "For clinics that offer home physiotherapy, the system can assign visits to therapists by area, show the day's schedule and record session notes on a phone.",
+      "## Billing and payments",
+      "The software should handle package payments, per-session charges, receipts and pending balances, and support online payments where the clinic wants them.",
+      "## Privacy and data security",
+      "Assessment notes and progress records are personal health data. Use secure sign-in, role-based access for staff, encrypted connections and regular backups, and only collect the information the clinic actually needs.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds healthcare software and mobile apps, including systems for clinics that manage appointments, treatment records and patient communication. We design around how your therapists work and the way your patients book and pay. Contact us to discuss software for your physiotherapy clinic."
+    ],
+    "faqs": [
+      {
+        "question": "Can patients book physiotherapy sessions online?",
+        "answer": "Yes. Patients can book or reschedule sessions from a website or app, and the system can track how many sessions remain in their package."
+      },
+      {
+        "question": "Can therapists share exercise videos with patients?",
+        "answer": "Yes. A patient app can show assigned exercises with images or videos, instructions and reminders, and let patients mark them as done."
+      },
+      {
+        "question": "Does the software work for home-visit physiotherapy?",
+        "answer": "It can. Visits can be assigned to therapists by area, and therapists can view their schedule and add notes from their phones."
+      },
+      {
+        "question": "Is patient data kept secure?",
+        "answer": "It should be. The system can use secure sign-in, role-based access, encrypted connections and regular backups to protect patient records."
+      }
+    ]
+  },
+  {
+    "slug": "google-ads-conversion-tracking-guide-business",
+    "title": "Google Ads Conversion Tracking: A Guide",
+    "excerpt": "Why conversion tracking matters for Google Ads, which actions to track, how to set it up on your website and how to check that it works.",
+    "description": "A plain guide for Indian businesses on Google Ads conversion tracking: choosing what to track, setting up tags, testing them and using the data to cut waste.",
+    "date": "2026-12-01",
+    "readTime": "6 min read",
+    "category": "Digital Marketing",
+    "service": "web-development",
+    "image": "/blog-covers/google-ads-conversion-tracking-guide-business.jpg",
+    "keywords": [
+      "Google Ads conversion tracking",
+      "conversion tracking setup India",
+      "Google Ads lead tracking Hyderabad",
+      "track form submissions Google Ads",
+      "Google Tag Manager conversion setup"
+    ],
+    "takeaways": [
+      "Without conversion tracking, Google Ads can only optimise for clicks, not leads or sales.",
+      "Track the actions that matter to your business, such as form submissions, calls or purchases.",
+      "Mark only your most important action as the primary conversion so bidding focuses on it.",
+      "Always test the tag after setup to confirm it fires once per real conversion.",
+      "Respect visitor consent and privacy rules when you add tracking to your website."
+    ],
+    "content": [
+      "Google Ads conversion tracking records when someone who clicked your ad takes a valuable action, such as submitting an enquiry form or completing a purchase. Without it, you can see clicks and spend but not which ads, keywords or campaigns actually bring business.",
+      "## Why it matters",
+      "Automated bidding strategies learn from conversion data. If conversions are not tracked, or are tracked wrongly, the system optimises for the wrong thing and budget is often wasted on clicks that never become leads.",
+      "## Decide what to track",
+      "Start with the actions that matter most: enquiry or quote form submissions, purchases, sign-ups or booked appointments. Secondary actions, such as viewing a pricing page, can be tracked too, but should not drive bidding.",
+      "## Primary and secondary conversions",
+      "In your Google Ads account, set your most important action as a primary conversion so bidding focuses on it. Keep other actions as secondary so you can still see them in reports without confusing the system.",
+      "## Setting up the tag",
+      "Conversion tracking uses a tag on your website that fires when the action happens, for example on a thank-you page or when a form is successfully submitted. Many businesses manage these tags through Google Tag Manager, which keeps tracking code in one place and makes later changes easier.",
+      "## Lead form extensions and calls",
+      "If you use Google's own lead forms inside ads, those leads are recorded by Google without a website tag. Calls from ads can also be tracked as conversions using the options Google Ads provides.",
+      "## Test before you trust the data",
+      "After setup, submit a real test enquiry and check that the conversion is recorded once, not twice and not on page load. Google's tag testing tools and the conversion status in your account help confirm that tags are working.",
+      "## Consent and privacy",
+      "If your website asks visitors for cookie consent, tracking should respect their choice. Set this up carefully so measurement works for visitors who agree, without collecting data from those who decline.",
+      "## Use the data",
+      "Once conversions are reliable, review which campaigns, keywords and ads bring leads, pause what does not convert and move budget towards what does. Revisit tracking whenever you change your website forms or pages.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds websites and landing pages for businesses running Google Ads and sets up form tracking so leads are measured correctly. We help you choose the right conversion actions and test that they fire as expected. Contact us to discuss your website and ad tracking."
+    ],
+    "faqs": [
+      {
+        "question": "Do I need conversion tracking for a small Google Ads budget?",
+        "answer": "Yes. Even with a small budget, conversion data shows which ads and keywords bring leads, so you can stop spending on what does not work."
+      },
+      {
+        "question": "What is the difference between primary and secondary conversions?",
+        "answer": "Primary conversions are used for bidding and the main conversion column. Secondary conversions are recorded for reporting but do not guide automated bidding."
+      },
+      {
+        "question": "Why are my conversions counted twice?",
+        "answer": "This usually happens when the tag fires on page reload or when two tags track the same action. Test the setup and remove duplicate tags."
+      },
+      {
+        "question": "Do Google lead form leads need a website tag?",
+        "answer": "No. Leads submitted through Google's own lead forms inside ads are recorded in Google Ads without a tag on your website."
+      }
+    ]
+  },
+  {
     "slug": "ca-accounting-firm-website-india",
     "title": "Website for CA & Accounting Firms: A Guide",
     "excerpt": "What a chartered accountant or accounting firm's website needs: clear services, trust signals, compliance reminders and a secure way for clients to share documents.",
