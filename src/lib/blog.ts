@@ -22,6 +22,140 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "dental-clinic-software-app-india",
+    "title": "Dental Clinic Software & App Guide",
+    "excerpt": "How dental clinics can use software and a patient app for appointments, treatment plans, dental charts, recalls, lab work and billing.",
+    "description": "A guide for dental clinics in Hyderabad and India on software for appointments, dental charts, treatment plans, recalls, lab orders and billing.",
+    "date": "2026-12-02",
+    "readTime": "6 min read",
+    "category": "Healthcare",
+    "service": "healthcare-software-development",
+    "image": "/blog-covers/dental-clinic-software-app-india.jpg",
+    "keywords": [
+      "dental clinic software India",
+      "dental practice management Hyderabad",
+      "dental appointment booking app",
+      "dental charting software",
+      "dental clinic billing software"
+    ],
+    "takeaways": [
+      "Dental software should be built around treatment plans that run over several visits, not single appointments.",
+      "A tooth chart linked to each patient's history keeps diagnosis and treatment clear for every dentist.",
+      "Recall reminders for check-ups and cleanings bring patients back without manual calls.",
+      "Tracking lab work such as crowns and aligners avoids delays at the fitting visit.",
+      "Patient records need sign-in, role-based access and careful handling."
+    ],
+    "content": [
+      "Dental clinic software helps a clinic manage appointments, patient records, tooth charts, treatment plans, lab work and billing in one place. Many dental treatments, such as root canals, crowns or orthodontics, run over several visits, so the system should follow the full plan rather than treat each visit on its own.",
+      "## Who this is for",
+      "This guide suits single-chair clinics, multi-chair practices, dental chains with more than one branch and specialists such as orthodontists or implant surgeons.",
+      "## Appointments and chairs",
+      "The calendar should show each dentist and each chair, so the front desk can book the right time slot for the right procedure. Longer procedures need longer slots. Online booking, confirmation messages and reminders reduce no-shows and empty chairs.",
+      "## Tooth chart and clinical notes",
+      "A visual tooth chart lets the dentist mark findings, planned work and completed work on each tooth. Clinical notes, X-ray images and photos are stored with the patient record, so any dentist in the clinic can see the history before starting.",
+      "## Treatment plans and estimates",
+      "The dentist can create a treatment plan with each step, the number of visits and the estimated cost. Patients can see the plan, agree to it and track which steps are done. Clear estimates help patients decide and reduce billing disputes later.",
+      "## Recalls and follow-ups",
+      "Many patients forget routine check-ups and cleanings. The system can send recall reminders at the interval the dentist sets, and follow up after procedures to check how the patient is doing.",
+      "## Lab work",
+      "Crowns, bridges, dentures and aligners are often made by an outside lab. The software can record each lab order, the expected delivery date and its status, so the fitting appointment is booked only when the work is ready.",
+      "## Billing and payments",
+      "Bills can be raised per visit or per treatment plan, with part payments and instalments tracked against the plan. Online payment links, receipts and daily collection reports help the front desk and the owner.",
+      "## Patient app",
+      "A simple app or patient portal lets people book visits, see their treatment plan, get reminders, pay bills and view prescriptions or care instructions after a procedure.",
+      "## Multiple branches",
+      "Dental chains need one patient record across branches, separate calendars for each location and reports that compare branches on appointments and collections.",
+      "## Privacy and security",
+      "Dental records are health data. Each staff member should see only what their role needs, every change should be logged, and data should be backed up and protected with secure sign-in.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds healthcare software and apps for clinics in Hyderabad and across India. We can build a dental clinic system around how your chairs, dentists and branches actually work, or connect it to the tools you already use. Share your requirements and we will suggest a practical first version."
+    ],
+    "faqs": [
+      {
+        "question": "What should dental clinic software include?",
+        "answer": "Appointments by dentist and chair, a tooth chart, clinical notes and images, treatment plans with estimates, recall reminders, lab order tracking and billing with part payments."
+      },
+      {
+        "question": "Can patients book dental appointments online?",
+        "answer": "Yes. A website booking page or patient app can show open slots, confirm the booking and send reminders before the visit."
+      },
+      {
+        "question": "Can the software handle a dental chain with several branches?",
+        "answer": "Yes. It can keep one patient record across branches, with separate calendars per branch and reports that compare locations."
+      },
+      {
+        "question": "How is patient data kept safe?",
+        "answer": "Through secure sign-in, role-based access, activity logs and regular backups, so only the right staff see each record."
+      }
+    ]
+  },
+  {
+    "slug": "content-marketing-blog-strategy-small-business-india",
+    "title": "Content Marketing Guide for Small Businesses",
+    "excerpt": "How small businesses in India can plan blog posts and helpful content that answers customer questions and brings steady visitors from search.",
+    "description": "A practical content marketing guide for small businesses in Hyderabad and India: picking topics, writing helpful posts, linking pages and measuring results.",
+    "date": "2026-12-02",
+    "readTime": "6 min read",
+    "category": "Digital Marketing",
+    "service": "web-development",
+    "image": "/blog-covers/content-marketing-blog-strategy-small-business-india.jpg",
+    "keywords": [
+      "content marketing small business India",
+      "blog strategy for business Hyderabad",
+      "SEO blog writing guide",
+      "business blog topics ideas",
+      "content marketing for leads"
+    ],
+    "takeaways": [
+      "Good content answers the real questions your customers ask before they buy.",
+      "A short list of topics tied to your services works better than random posts.",
+      "Answer-first writing helps both readers and search and AI tools understand the page.",
+      "Each post should link to the matching service page and a clear next step.",
+      "Measure visits, enquiries and rankings, then update posts that are close to working."
+    ],
+    "content": [
+      "Content marketing means publishing helpful articles, guides and answers that your customers look for, so they find your business through search and trust you before they enquire. For a small business, a steady blog tied to your services can bring visitors for months or years after a post goes live.",
+      "## Start with customer questions",
+      "The best topics come from questions customers already ask your team: what something costs to plan for, how long it takes, which option suits them and what to check before choosing a provider. Write these down from calls, emails and enquiry forms.",
+      "## Group topics around your services",
+      "List your main services and place each question under the service it relates to. This gives you a topic plan where every post supports a service page, instead of scattered articles that do not lead anywhere.",
+      "## Write answer-first",
+      "Put the direct answer in the first two or three sentences, then explain the details. Use clear headings, short paragraphs and plain words. This helps busy readers and makes it easier for search engines and AI assistants to understand and quote the page.",
+      "## Add local and practical detail",
+      "If you serve a city or region, mention it naturally where it is relevant. Practical checklists, steps and examples from your own process make a post more useful than general advice copied from elsewhere.",
+      "## Link posts to services",
+      "Each post should link to the matching service page and end with a clear next step, such as a contact form or free consultation. Linking related posts to each other also helps readers and search engines find more of your content.",
+      "## Keep a steady schedule",
+      "Publishing regularly, even one or two posts a week, builds more value over time than a burst of posts followed by months of silence. A simple calendar with topic, owner and due date keeps it on track.",
+      "## Share what you publish",
+      "Share new posts on your social pages, in email newsletters and with customers who asked that question. Content you already have can also answer sales enquiries faster.",
+      "## Measure and update",
+      "Use analytics and search console data to see which posts bring visits and enquiries. Posts that rank just below the top results are often worth updating with clearer answers, better headings or new details.",
+      "## Common mistakes",
+      "Avoid writing only about your company instead of customer problems, copying content from other sites, stuffing keywords, and publishing posts with no link to a service or next step.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds websites and supports digital marketing for businesses in Hyderabad and across India. We can set up a blog that is easy to update, plan topics around your services and make sure each post is fast, well structured and linked to your enquiry flow."
+    ],
+    "faqs": [
+      {
+        "question": "How often should a small business publish blog posts?",
+        "answer": "A steady pace you can keep up, such as one or two posts a week, works better than many posts at once followed by long gaps."
+      },
+      {
+        "question": "How do I find blog topics for my business?",
+        "answer": "Use the questions customers ask in calls, emails and enquiry forms, then group them under the services they relate to."
+      },
+      {
+        "question": "How long does content marketing take to show results?",
+        "answer": "It usually takes a few months for new posts to gain steady search traffic, and results build as more useful posts are added and updated."
+      },
+      {
+        "question": "Should every blog post link to a service page?",
+        "answer": "Yes. Linking each post to the matching service and a clear next step turns readers into enquiries."
+      }
+    ]
+  },
+  {
     "slug": "physiotherapy-clinic-software-app-india",
     "title": "Physiotherapy Clinic Software & App Guide",
     "excerpt": "How physiotherapy clinics can use software and a patient app for appointments, treatment plans, home exercise programmes, progress notes and billing.",
