@@ -22,6 +22,136 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "veterinary-pet-clinic-software-app-india",
+    "title": "Veterinary & Pet Clinic Software Guide",
+    "excerpt": "How vet and pet clinics can use software and a pet owner app for appointments, pet records, vaccination reminders, pharmacy stock and billing.",
+    "description": "A guide for veterinary and pet clinics in Hyderabad and India on software for appointments, pet records, vaccine reminders, pharmacy stock and billing.",
+    "date": "2026-12-03",
+    "readTime": "6 min read",
+    "category": "Healthcare",
+    "service": "healthcare-software-development",
+    "image": "/blog-covers/veterinary-pet-clinic-software-app-india.jpg",
+    "keywords": [
+      "veterinary clinic software India",
+      "pet clinic management Hyderabad",
+      "vet appointment booking app",
+      "pet vaccination reminder software",
+      "veterinary billing software"
+    ],
+    "takeaways": [
+      "Vet software should keep one record per pet, linked to its owner, rather than one record per person.",
+      "Vaccination and deworming reminders bring owners back on time without manual calls.",
+      "Pharmacy and pet food stock linked to billing avoids running out of common items.",
+      "A simple pet owner app makes booking, reminders and records easy to reach.",
+      "Grooming, boarding and surgery can each have their own slots and charges in one system."
+    ],
+    "content": [
+      "Veterinary clinic software helps a vet or pet clinic manage appointments, pet records, vaccinations, treatments, pharmacy stock and billing in one place. The main difference from human clinic software is that each record belongs to a pet, and one owner may bring several pets with different histories and schedules.",
+      "## Who this is for",
+      "This guide suits single-vet clinics, multi-doctor pet hospitals, clinics with grooming or boarding, and chains with more than one branch.",
+      "## Pet and owner records",
+      "Each pet gets its own profile with species, breed, age, weight, allergies and medical history, linked to the owner's contact details. When an owner calls, the front desk can see all their pets at once and pick the right one.",
+      "## Appointments",
+      "The calendar should show each vet and each service, such as consultations, vaccinations, surgery, grooming or boarding. Different services need different slot lengths. Online booking, confirmations and reminders cut down on missed visits.",
+      "## Vaccination and deworming reminders",
+      "Pets need vaccines, boosters and deworming on a schedule. The system can work out the next due date from the last dose and send reminders to the owner, so the clinic does not have to track these by hand.",
+      "## Treatment notes and prescriptions",
+      "Vets can record symptoms, diagnosis, treatment, lab results and images during the visit. Prescriptions can be printed or shared with the owner, along with care instructions for after the visit.",
+      "## Pharmacy and pet supplies",
+      "Many clinics sell medicines, pet food and accessories. Linking stock to billing shows what is running low, tracks batches and expiry dates for medicines, and keeps sales records accurate.",
+      "## Billing and payments",
+      "One bill can include the consultation, vaccines, medicines and any grooming or boarding charges. Online payment links, receipts and daily collection reports help the front desk and the owner of the clinic.",
+      "## Pet owner app",
+      "A simple app lets owners book visits, see each pet's vaccination history, get reminders, pay bills and view prescriptions. It also gives the clinic a direct way to share care tips or clinic updates.",
+      "## Grooming and boarding",
+      "If the clinic offers grooming or boarding, these can be booked like appointments, with check-in and check-out for boarding stays and notes on feeding or medicines during the stay.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds healthcare software and apps for clinics in Hyderabad and across India. We can build a veterinary clinic system and pet owner app around how your clinic actually works, or connect it to tools you already use. Share your requirements and we will suggest a practical first version."
+    ],
+    "faqs": [
+      {
+        "question": "What should veterinary clinic software include?",
+        "answer": "Pet and owner records, appointments by vet and service, vaccination reminders, treatment notes and prescriptions, pharmacy stock and billing."
+      },
+      {
+        "question": "Can one owner have several pets in the system?",
+        "answer": "Yes. Each pet has its own record and history, all linked to the same owner, so the front desk can find every pet from one contact."
+      },
+      {
+        "question": "Can the software send vaccine reminders to pet owners?",
+        "answer": "Yes. It can work out the next due date from the last dose and send reminders by message, email or app notification."
+      },
+      {
+        "question": "Can grooming and boarding be managed in the same system?",
+        "answer": "Yes. They can be booked as separate services with their own slots, charges and notes, and billed together with treatment."
+      }
+    ]
+  },
+  {
+    "slug": "mobile-app-maintenance-updates-guide-india",
+    "title": "Mobile App Maintenance & Updates Guide",
+    "excerpt": "What it takes to keep a business app working after launch: OS updates, bug fixes, security, store rules, monitoring and planned improvements.",
+    "description": "A guide for businesses in Hyderabad and India on mobile app maintenance after launch: OS updates, bug fixes, security, app store rules and monitoring.",
+    "date": "2026-12-03",
+    "readTime": "6 min read",
+    "category": "Mobile Apps",
+    "service": "mobile-app-development",
+    "image": "/blog-covers/mobile-app-maintenance-updates-guide-india.jpg",
+    "keywords": [
+      "mobile app maintenance India",
+      "app maintenance services Hyderabad",
+      "app updates after launch",
+      "Android iOS app support",
+      "app bug fixing and monitoring"
+    ],
+    "takeaways": [
+      "An app needs regular work after launch because phones, operating systems and store rules keep changing.",
+      "Crash and error monitoring shows problems before many users complain.",
+      "Security updates for the app, its server and its libraries should be planned, not left until something breaks.",
+      "Small, regular releases are safer and easier to test than rare large ones.",
+      "A clear maintenance plan says what is covered, how fast issues are handled and who decides on new features."
+    ],
+    "content": [
+      "Mobile app maintenance is the ongoing work that keeps an app working, secure and accepted by the app stores after it goes live. It covers updates for new phone operating systems, bug fixes, security patches, server upkeep and small improvements based on how people use the app.",
+      "## Why apps need maintenance",
+      "Android and iOS release new versions every year, and app stores update their rules on privacy, permissions and target versions. An app that is not updated can start crashing on newer phones, lose features or be blocked from receiving updates in the store.",
+      "## Operating system and store updates",
+      "Each new OS version should be tested before most users move to it. Store requirements, such as minimum target versions and privacy disclosures, need to be met by their deadlines so the app can keep shipping updates.",
+      "## Bug fixes",
+      "Real users find problems that testing missed, often on specific phone models or slow networks. A simple process for reporting, ranking and fixing bugs keeps the app reliable and protects its store rating.",
+      "## Crash and performance monitoring",
+      "Monitoring tools report crashes, errors and slow screens with details of the device and app version. This lets the team fix the most common problems first, often before many users notice.",
+      "## Security updates",
+      "The app, its server and the libraries it uses all receive security fixes over time. These should be applied on a regular schedule, along with checks on sign-in, data storage and access rules.",
+      "## Server and backend upkeep",
+      "Most business apps depend on a server, database and third-party services such as payments or messaging. These need backups, monitoring, updates and capacity checks as the number of users grows.",
+      "## Planned improvements",
+      "User feedback, reviews and usage data show which features people use and where they get stuck. Small, regular releases with clear goals are easier to test and safer than rare large updates.",
+      "## What a maintenance plan should cover",
+      "A good plan lists what is included, such as OS updates, bug fixes, security and monitoring, how quickly different issues are handled, how often releases go out and how new feature requests are estimated and approved.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds and maintains mobile apps for businesses in Hyderabad and across India. We can take over an existing app, review its health, and set up a maintenance plan with monitoring, updates and regular releases that fit your goals."
+    ],
+    "faqs": [
+      {
+        "question": "Why does a mobile app need maintenance after launch?",
+        "answer": "Phone operating systems, app store rules and security needs keep changing, so an app needs regular updates to keep working and stay in the stores."
+      },
+      {
+        "question": "What is included in app maintenance?",
+        "answer": "Usually OS and store updates, bug fixes, crash monitoring, security patches, server upkeep and small planned improvements."
+      },
+      {
+        "question": "How often should a business app be updated?",
+        "answer": "Small, regular releases work best, along with updates before each new OS version and store deadline, and quick fixes for serious bugs."
+      },
+      {
+        "question": "Can you maintain an app built by another team?",
+        "answer": "Yes. We start by reviewing the code, server setup and store accounts, then agree on a maintenance plan and fix the most urgent issues first."
+      }
+    ]
+  },
+  {
     "slug": "dental-clinic-software-app-india",
     "title": "Dental Clinic Software & App Guide",
     "excerpt": "How dental clinics can use software and a patient app for appointments, treatment plans, dental charts, recalls, lab work and billing.",
