@@ -22,6 +22,134 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "ai-demand-forecasting-inventory-planning-india",
+    "title": "AI Demand Forecasting for Businesses",
+    "excerpt": "How retailers, distributors and manufacturers can use AI demand forecasting to plan stock, reduce shortages and avoid tying up cash in slow items.",
+    "description": "A guide for businesses in Hyderabad and India on AI demand forecasting: what data it needs, how it plans stock and how to start with a small pilot.",
+    "date": "2026-12-04",
+    "readTime": "6 min read",
+    "category": "AI",
+    "service": "ai-development",
+    "image": "/blog-covers/ai-demand-forecasting-inventory-planning-india.jpg",
+    "keywords": [
+      "AI demand forecasting India",
+      "sales forecasting software Hyderabad",
+      "inventory planning with AI",
+      "stock forecasting for retailers",
+      "demand planning software"
+    ],
+    "takeaways": [
+      "Demand forecasting estimates how much of each item you will sell, so you can order the right stock at the right time.",
+      "Clean sales history by item, location and date matters more than the choice of model.",
+      "Seasons, festivals, promotions and price changes should be included as signals.",
+      "Forecasts work best as suggestions that buyers can review and adjust.",
+      "Start with a pilot on a few product groups and compare results with your current method."
+    ],
+    "content": [
+      "AI demand forecasting uses your past sales and other signals to estimate how much of each product you will sell in the coming days, weeks or months. It helps retailers, distributors and manufacturers order the right quantity, keep popular items in stock and avoid locking cash in slow-moving products.",
+      "## Who this is for",
+      "This guide suits retail chains, e-commerce sellers, distributors, wholesalers and manufacturers who manage many products and want more reliable purchase and production planning.",
+      "## What data it needs",
+      "The base is sales history by item, location and date. Stock levels, purchase lead times, prices, promotions and returns make forecasts more useful. The data does not need to be perfect, but gaps and errors should be cleaned before training.",
+      "## Signals beyond past sales",
+      "Demand in India changes with festivals, weddings, school terms, weather and local events. Promotions, price changes and new product launches also shift sales. Adding these as signals helps the forecast explain sudden peaks instead of treating them as noise.",
+      "## From forecast to purchase plan",
+      "A forecast becomes useful when it turns into action. The system can suggest reorder quantities for each item based on expected demand, current stock, supplier lead time and a safety buffer, and flag items at risk of running out or overstocking.",
+      "## Keeping people in control",
+      "Buyers and store managers know things the data does not, such as a supplier delay or a local event. The best setups show the forecast as a suggestion, let staff adjust it with a reason, and learn from those adjustments over time.",
+      "## Measuring accuracy",
+      "Track how close forecasts are to actual sales for each product group, and compare them with your current method. Watch business results too: fewer stock-outs, less dead stock and better use of working capital.",
+      "## Connecting to your systems",
+      "Forecasting works best when it reads sales and stock directly from your billing, POS, e-commerce or inventory software, and sends suggested orders back to the purchase team. This avoids manual exports every week.",
+      "## How to start",
+      "Pick a few product groups with enough sales history, run the forecast alongside your current planning for a few weeks, and compare results. Expand once the team trusts the suggestions and the process is clear.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds AI solutions and custom software for businesses in Hyderabad and across India. We can review your sales and stock data, build a forecasting pilot for selected products, and connect it to your existing billing or inventory system."
+    ],
+    "faqs": [
+      {
+        "question": "What is AI demand forecasting?",
+        "answer": "It uses past sales and signals such as seasons, festivals and promotions to estimate how much of each product you will sell, so you can plan stock and purchases."
+      },
+      {
+        "question": "How much sales history is needed?",
+        "answer": "More history helps, especially to capture seasonal patterns. A review of your data will show which product groups have enough history to start with."
+      },
+      {
+        "question": "Will AI replace our buyers?",
+        "answer": "No. The forecast gives suggestions, and buyers review and adjust them using what they know about suppliers, events and the market."
+      },
+      {
+        "question": "Can it work with our existing billing or inventory software?",
+        "answer": "Usually yes. The forecasting system can read sales and stock from your current software and send suggested orders back to it."
+      }
+    ]
+  },
+  {
+    "slug": "insurance-agency-management-software-india",
+    "title": "Insurance Agency Management Software Guide",
+    "excerpt": "How insurance agents and brokers can use software to manage clients, policies, renewals, claims follow-ups and commissions in one place.",
+    "description": "A guide for insurance agents and brokers in Hyderabad and India on software for clients, policies, renewal reminders, claims tracking and commissions.",
+    "date": "2026-12-04",
+    "readTime": "6 min read",
+    "category": "Custom Software",
+    "service": "custom-software-development",
+    "image": "/blog-covers/insurance-agency-management-software-india.jpg",
+    "keywords": [
+      "insurance agency software India",
+      "insurance agent CRM Hyderabad",
+      "policy renewal reminder software",
+      "insurance broker management system",
+      "insurance commission tracking"
+    ],
+    "takeaways": [
+      "One client record should show every policy the family or business holds, across insurers.",
+      "Automatic renewal reminders protect income and keep clients covered.",
+      "Claims tracking helps agents support clients and follow up with insurers on time.",
+      "Commission tracking by insurer and product shows what is due and what has been received.",
+      "Client documents and personal data need secure storage and role-based access."
+    ],
+    "content": [
+      "Insurance agency management software helps agents and brokers keep clients, policies, renewals, claims and commissions in one place. Instead of spreadsheets and paper files, the team can see each client's full cover, know which renewals are coming up and track what commission is due from each insurer.",
+      "## Who this is for",
+      "This guide suits individual agents with a growing client base, agency teams, corporate agents and brokers who work with several insurers across health, motor, life and business insurance.",
+      "## Client and policy records",
+      "Each client or family record lists all their policies, with insurer, product, sum insured, premium, start and end dates. For business clients, the record can hold group and commercial policies together. Documents such as policy copies and ID proofs are stored with the record.",
+      "## Renewal reminders",
+      "Missed renewals mean lost income and clients left without cover. The system can list upcoming renewals and send reminders to both the client and the agent ahead of the due date, with follow-up tasks if the client has not responded.",
+      "## Leads and quotations",
+      "New enquiries can be captured from the website, ads or referrals and tracked through quotation, follow-up and conversion. Agents can compare options and share quotes with the client from the same system.",
+      "## Claims follow-up",
+      "When a client makes a claim, the agent can log it, track required documents and record each update from the insurer or third-party administrator. This keeps the client informed and avoids delays from missing paperwork.",
+      "## Commission tracking",
+      "Commission rates differ by insurer and product. The system can calculate expected commission on each policy, record what has been received, and show pending amounts by insurer, product or sub-agent.",
+      "## Client portal or app",
+      "A simple portal or app lets clients view their policies, download documents, get renewal reminders and raise service requests without calling the office.",
+      "## Security and privacy",
+      "Insurance records hold personal, health and financial details. Access should depend on each staff member's role, activity should be logged, and data should be backed up and protected with secure sign-in.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom software for businesses in Hyderabad and across India. We can build an insurance agency system around how your team works with clients, policies and insurers, with renewal reminders, claims tracking and commission reports."
+    ],
+    "faqs": [
+      {
+        "question": "What should insurance agency software include?",
+        "answer": "Client and policy records, renewal reminders, lead and quotation tracking, claims follow-up, commission tracking and secure document storage."
+      },
+      {
+        "question": "Can the software send renewal reminders automatically?",
+        "answer": "Yes. It can list policies due for renewal and send reminders to clients and agents before the due date, with follow-up tasks."
+      },
+      {
+        "question": "Can it handle policies from several insurers?",
+        "answer": "Yes. Each policy records its insurer and product, so one client record can show cover from many insurers."
+      },
+      {
+        "question": "Can it track commissions for sub-agents?",
+        "answer": "Yes. Commissions can be calculated per policy and split or reported by agent, sub-agent, insurer or product."
+      }
+    ]
+  },
+  {
     "slug": "veterinary-pet-clinic-software-app-india",
     "title": "Veterinary & Pet Clinic Software Guide",
     "excerpt": "How vet and pet clinics can use software and a pet owner app for appointments, pet records, vaccination reminders, pharmacy stock and billing.",
