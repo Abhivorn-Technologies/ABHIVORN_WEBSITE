@@ -22,6 +22,134 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "garage-car-service-centre-software-india",
+    "title": "Garage & Car Service Centre Software Guide",
+    "excerpt": "How garages and car or bike service centres can use software for job cards, service reminders, spare parts stock, estimates and billing.",
+    "description": "A guide for garages and service centres in Hyderabad and India on software for job cards, estimates, spare parts, service reminders and billing.",
+    "date": "2026-12-05",
+    "readTime": "6 min read",
+    "category": "Custom Software",
+    "service": "custom-software-development",
+    "image": "/blog-covers/garage-car-service-centre-software-india.jpg",
+    "keywords": [
+      "garage management software India",
+      "car service centre software Hyderabad",
+      "workshop job card software",
+      "vehicle service reminder app",
+      "spare parts inventory for garages"
+    ],
+    "takeaways": [
+      "A digital job card records the vehicle, complaints, work done, parts used and the mechanic for every visit.",
+      "Estimates approved by the customer before work starts avoid billing disputes.",
+      "Spare parts stock linked to job cards shows what is used, what is low and what to reorder.",
+      "Service reminders based on date or distance bring customers back on time.",
+      "Vehicle history by registration number helps the team give better advice on each visit."
+    ],
+    "content": [
+      "Garage management software helps car and bike workshops run each vehicle visit from check-in to delivery: job cards, estimates, mechanic assignment, spare parts, billing and service reminders. It replaces paper job cards and scattered notebooks with one record per vehicle that the whole team can see.",
+      "## Who this is for",
+      "This guide suits independent garages, multi-brand car and bike service centres, body shops, tyre and battery outlets, and workshop chains with more than one branch.",
+      "## Vehicle check-in and job cards",
+      "At check-in, the advisor records the registration number, odometer reading, fuel level, customer complaints and photos of existing damage. The job card then lists the work to be done, the mechanic assigned and the expected delivery time.",
+      "## Estimates and approvals",
+      "Before work starts, the system creates an estimate for labour and parts. The customer can approve it by link or at the counter. If extra work is found during repair, a revised estimate is sent for approval, so the final bill has no surprises.",
+      "## Mechanic and bay tracking",
+      "Managers can see which vehicles are in which bay, who is working on them and which jobs are waiting for parts or approval. This helps plan the day and give customers accurate delivery times.",
+      "## Spare parts and stock",
+      "Parts used on each job card are deducted from stock automatically. The system shows low stock, tracks purchases from suppliers and helps avoid both shortages and parts sitting unused on the shelf.",
+      "## Billing and payments",
+      "The final invoice pulls labour and parts from the job card, applies taxes and accepts payment by cash, card or online link. Daily reports show collections, pending payments and revenue by service type.",
+      "## Service reminders and vehicle history",
+      "Each vehicle keeps a full service history by registration number. The system can remind customers about the next service by date or distance, along with insurance renewal or other due items, so they return to the same garage.",
+      "## Customer app or updates",
+      "Customers can receive status updates, view estimates, approve extra work, pay and download invoices from their phone. Some garages add online booking and pick-up and drop requests.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom software for businesses in Hyderabad and across India. We can build a garage management system around how your workshop runs, with job cards, estimates, parts stock, billing and service reminders, and add a customer app if you need one."
+    ],
+    "faqs": [
+      {
+        "question": "What should garage management software include?",
+        "answer": "Vehicle check-in, job cards, estimates and approvals, mechanic tracking, spare parts stock, billing and service reminders."
+      },
+      {
+        "question": "Can customers approve estimates online?",
+        "answer": "Yes. The estimate can be sent by link so the customer approves it before work starts, and revised estimates can be approved the same way."
+      },
+      {
+        "question": "Can the software send service reminders?",
+        "answer": "Yes. Reminders can be based on the last service date or expected distance, and sent by message, email or app notification."
+      },
+      {
+        "question": "Does it work for garages with more than one branch?",
+        "answer": "Yes. Each branch can have its own bays, staff and stock, while the owner sees combined reports across all branches."
+      }
+    ]
+  },
+  {
+    "slug": "google-search-console-guide-business-website",
+    "title": "Google Search Console Guide for Businesses",
+    "excerpt": "What Google Search Console shows business owners, how to set it up, and which reports to check to keep your website visible in search.",
+    "description": "A practical Google Search Console guide for businesses in Hyderabad and India: setup, sitemaps, indexing, search queries and fixing common issues.",
+    "date": "2026-12-05",
+    "readTime": "6 min read",
+    "category": "Digital Marketing",
+    "service": "web-development",
+    "image": "/blog-covers/google-search-console-guide-business-website.jpg",
+    "keywords": [
+      "Google Search Console guide",
+      "Search Console for business website",
+      "submit sitemap to Google",
+      "fix indexing issues India",
+      "website SEO Hyderabad"
+    ],
+    "takeaways": [
+      "Google Search Console is a free tool that shows how your website appears in Google Search.",
+      "Verify the whole domain so all versions of your site are covered in one place.",
+      "Submit your sitemap so Google can find your important pages.",
+      "The Performance report shows which searches bring visitors and which pages they land on.",
+      "Check the Pages and Core Web Vitals reports regularly to catch indexing and speed problems early."
+    ],
+    "content": [
+      "Google Search Console is a free tool from Google that shows how your website performs in Google Search. It tells you which searches show your pages, how many people click, which pages are indexed and what problems may be stopping pages from appearing.",
+      "## Who this is for",
+      "This guide suits business owners, marketing teams and anyone responsible for a company website who wants to understand and improve how the site shows up in Google.",
+      "## Setting it up",
+      "Sign in with a Google account the business controls and add your website as a property. A domain property, verified through a DNS record at your domain provider, covers every version of the site, including www and non-www, in one place.",
+      "## Submitting your sitemap",
+      "A sitemap lists the pages you want Google to know about. Submit its address in the Sitemaps section, and check that Google reads it without errors. Update it whenever you add important pages.",
+      "## The Performance report",
+      "This report shows the search queries that bring people to your site, along with impressions, clicks, click-through rate and average position. Look for queries with many impressions but few clicks: better titles and descriptions on those pages can lift traffic.",
+      "## The Pages report",
+      "The Pages report shows which pages are indexed and which are not, with a reason for each. Common reasons include duplicate pages, pages blocked by a setting, redirects and pages Google found but has not indexed yet. Fix the ones that should appear in search.",
+      "## URL Inspection",
+      "Paste any page address into URL Inspection to see whether it is indexed, when Google last crawled it and how it was seen. After updating an important page, you can request indexing so Google checks it sooner.",
+      "## Experience and speed reports",
+      "The Core Web Vitals report groups pages by loading speed, responsiveness and layout stability on mobile and desktop. Pages marked as poor are worth fixing first, because slow pages can lose both visitors and rankings.",
+      "## A simple monthly routine",
+      "Once a month, check the Performance report for changes, review new issues in the Pages report, confirm the sitemap is read, and look at any messages from Google about security or manual actions.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds and maintains websites for businesses in Hyderabad and across India. We can set up Search Console for your site, fix indexing and speed issues, and improve pages based on what people are actually searching for."
+    ],
+    "faqs": [
+      {
+        "question": "Is Google Search Console free?",
+        "answer": "Yes. It is a free tool from Google for anyone who can verify ownership of a website."
+      },
+      {
+        "question": "What is the difference between Search Console and Google Analytics?",
+        "answer": "Search Console shows how your site appears in Google Search before people click. Analytics shows what visitors do on your site after they arrive."
+      },
+      {
+        "question": "Why are some of my pages not indexed?",
+        "answer": "The Pages report gives a reason for each page, such as duplicates, redirects, blocked pages or pages Google has not crawled yet. Fix the pages that should appear in search."
+      },
+      {
+        "question": "How often should I check Search Console?",
+        "answer": "A short monthly review is enough for most business websites, plus a check after launching new pages or a redesign."
+      }
+    ]
+  },
+  {
     "slug": "ai-demand-forecasting-inventory-planning-india",
     "title": "AI Demand Forecasting for Businesses",
     "excerpt": "How retailers, distributors and manufacturers can use AI demand forecasting to plan stock, reduce shortages and avoid tying up cash in slow items.",
