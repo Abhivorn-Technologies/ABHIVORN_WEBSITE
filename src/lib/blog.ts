@@ -22,6 +22,134 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "optical-store-eyewear-software-india",
+    "title": "Optical Store & Eyewear Software Guide",
+    "excerpt": "How optical stores and eye clinics can use software for eye test records, prescriptions, frame and lens stock, orders, billing and reminders.",
+    "description": "A guide for optical stores in Hyderabad and India on software for eye test records, prescriptions, frame and lens stock, lab orders and billing.",
+    "date": "2026-12-06",
+    "readTime": "6 min read",
+    "category": "Custom Software",
+    "service": "custom-software-development",
+    "image": "/blog-covers/optical-store-eyewear-software-india.jpg",
+    "keywords": [
+      "optical store software India",
+      "optical shop billing software Hyderabad",
+      "eyewear inventory management",
+      "spectacle order tracking software",
+      "eye test prescription records"
+    ],
+    "takeaways": [
+      "Each customer record should keep eye test results and prescriptions over time, not just sales.",
+      "Frames, lenses and contact lenses need stock tracking by brand, model, size, power and batch.",
+      "Spectacle orders sent to a lens lab should be tracked from order to fitting and delivery.",
+      "Reminders for eye tests and contact lens refills bring customers back.",
+      "Stores with several branches need shared stock and customer records across locations."
+    ],
+    "content": [
+      "Optical store software helps eyewear shops and eye clinics manage customers, eye test records, prescriptions, frame and lens stock, spectacle orders and billing in one place. It replaces order books and spreadsheets with a system that shows each customer's history and every order's status.",
+      "## Who this is for",
+      "This guide suits independent optical stores, eyewear chains, optometrists with a retail counter and eye clinics that sell spectacles and contact lenses.",
+      "## Customer and prescription records",
+      "Each customer record stores contact details, eye test results, prescriptions with dates, and past purchases. When a customer returns, staff can compare old and new prescriptions and suggest the right lenses quickly.",
+      "## Frame, lens and contact lens stock",
+      "Frames are tracked by brand, model, colour and size. Lenses and contact lenses are tracked by type, power, coating and batch, with expiry dates where needed. Low stock alerts and supplier purchase records help keep popular items available.",
+      "## Spectacle orders and lab tracking",
+      "When lenses are ordered from a lab, the system records the prescription, frame, lens type and promised date. Staff can see which orders are pending at the lab, ready for fitting or ready for pickup, and notify the customer when it is ready.",
+      "## Billing and payments",
+      "One bill can include the frame, lenses, coatings, eye test charges and any advance paid at the time of order. The balance is collected at delivery, and daily reports show sales, advances and pending payments.",
+      "## Reminders and repeat visits",
+      "The system can remind customers about yearly eye tests, contact lens refills and pickup of ready orders. Regular reminders help bring customers back without manual calls.",
+      "## Multiple branches",
+      "Chains can share customer and prescription records across stores, move stock between branches and compare sales by location, so a customer can be served at any branch.",
+      "## Online catalogue and booking",
+      "A simple website or app can show frames, let customers book an eye test slot and track their order status from their phone.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom software for businesses in Hyderabad and across India. We can build an optical store system around how your store works, with prescription records, frame and lens stock, lab order tracking, billing and reminders."
+    ],
+    "faqs": [
+      {
+        "question": "What should optical store software include?",
+        "answer": "Customer and prescription records, frame and lens stock, spectacle order tracking, billing with advances, and reminders for eye tests and refills."
+      },
+      {
+        "question": "Can it track orders sent to a lens lab?",
+        "answer": "Yes. Each order records the prescription, frame and lens details, and its status from ordered to ready for fitting and delivered."
+      },
+      {
+        "question": "Can it handle contact lens stock by power?",
+        "answer": "Yes. Contact lenses and spectacle lenses can be tracked by type, power, coating, batch and expiry date."
+      },
+      {
+        "question": "Does it work for stores with several branches?",
+        "answer": "Yes. Branches can share customer records, transfer stock and view combined reports, while each store keeps its own counter and stock."
+      }
+    ]
+  },
+  {
+    "slug": "progressive-web-app-vs-native-app-business",
+    "title": "Progressive Web App vs Native App Guide",
+    "excerpt": "What a progressive web app is, how it differs from a native mobile app, and how businesses can decide which one fits their needs and budget.",
+    "description": "A guide for businesses in Hyderabad and India comparing progressive web apps and native apps: features, app stores, offline use, cost and fit.",
+    "date": "2026-12-06",
+    "readTime": "6 min read",
+    "category": "Mobile Apps",
+    "service": "mobile-app-development",
+    "image": "/blog-covers/progressive-web-app-vs-native-app-business.jpg",
+    "keywords": [
+      "progressive web app vs native app",
+      "PWA development India",
+      "PWA for business Hyderabad",
+      "web app or mobile app",
+      "app development options for business"
+    ],
+    "takeaways": [
+      "A progressive web app runs in the browser but can be added to the home screen and work like an app.",
+      "Native apps are installed from app stores and get the fullest access to phone features.",
+      "A PWA usually needs one build for all devices, which can lower cost and speed up updates.",
+      "Native apps suit products that rely on deep device features, heavy offline use or app store presence.",
+      "Many businesses start with a PWA or website and add native apps once usage and needs are clear."
+    ],
+    "content": [
+      "A progressive web app, or PWA, is a website that behaves like an app: people can add it to their home screen, open it full screen, use parts of it offline and receive notifications on supported devices. A native app is built separately for Android and iOS and installed from the Play Store or App Store. The right choice depends on what your users need to do and how often they use it.",
+      "## Who this is for",
+      "This guide suits business owners and product teams deciding how to build a customer app, staff app or online service, especially when budget and launch time matter.",
+      "## How a PWA works",
+      "A PWA is opened from a link like any website, and the browser can offer to add it to the home screen. It can cache pages so some screens work with a weak connection, and updates go live as soon as the site is updated, with no app store review.",
+      "## How a native app works",
+      "A native app is downloaded from an app store and installed on the phone. It can use device features fully, such as background location, Bluetooth, advanced camera use and deeper notification options, and it appears in app store search.",
+      "## Main differences",
+      "PWAs are reached by link and need no install step, which lowers the barrier for new users. Native apps need a download but feel more permanent on the phone. Support for some PWA features, such as notifications, varies by device and browser, so test on the phones your customers use.",
+      "## Cost and maintenance",
+      "A PWA is usually one build that works across devices, so it can be quicker to launch and simpler to update. Native apps often need separate work for Android and iOS, store listings and release reviews, which adds time to each update.",
+      "## When a PWA fits",
+      "PWAs suit ordering, booking, catalogues, customer portals, internal staff tools and content services, where people mainly browse, fill forms and pay, and where reaching users quickly by link matters.",
+      "## When a native app fits",
+      "Native apps suit products that need deep phone features, heavy offline use, frequent daily use, strong notifications or visibility in app stores, such as delivery partner apps, fitness tracking or field apps that run in the background.",
+      "## A step-by-step approach",
+      "Many businesses launch a PWA or mobile-friendly website first, learn how customers use it, and then build native apps for the features that need them. The same backend can serve both.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds websites, web apps and mobile apps for businesses in Hyderabad and across India. We can review your goals and users, suggest whether a PWA, native app or both fits best, and plan a practical first version."
+    ],
+    "faqs": [
+      {
+        "question": "What is a progressive web app?",
+        "answer": "It is a website that works like an app. People can add it to their home screen, open it full screen and use some features offline."
+      },
+      {
+        "question": "Can a PWA be listed on the Play Store?",
+        "answer": "In many cases it can be packaged and listed on the Play Store. App Store listing for iOS usually needs a native or wrapped app, so check requirements for your case."
+      },
+      {
+        "question": "Is a PWA cheaper than a native app?",
+        "answer": "Often, because one build serves all devices and updates do not need store reviews. The final cost depends on features and design."
+      },
+      {
+        "question": "Can we start with a PWA and add a native app later?",
+        "answer": "Yes. Many businesses do this, reusing the same backend and data so the native app can be added when it is needed."
+      }
+    ]
+  },
+  {
     "slug": "garage-car-service-centre-software-india",
     "title": "Garage & Car Service Centre Software Guide",
     "excerpt": "How garages and car or bike service centres can use software for job cards, service reminders, spare parts stock, estimates and billing.",
