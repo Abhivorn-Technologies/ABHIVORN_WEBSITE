@@ -22,6 +22,134 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "franchise-management-software-india",
+    "title": "Franchise Management Software Guide",
+    "excerpt": "How franchise brands can use software to manage outlets, orders from franchisees, royalties, stock, audits and reports in one place.",
+    "description": "A guide for franchise brands in Hyderabad and India on software for outlet onboarding, franchisee orders, royalties, stock, audits and reports.",
+    "date": "2026-12-07",
+    "readTime": "6 min read",
+    "category": "Custom Software",
+    "service": "custom-software-development",
+    "image": "/blog-covers/franchise-management-software-india.jpg",
+    "keywords": [
+      "franchise management software India",
+      "franchise software Hyderabad",
+      "franchisee ordering portal",
+      "royalty tracking software",
+      "multi outlet management system"
+    ],
+    "takeaways": [
+      "One system can show every outlet's sales, stock and compliance to the brand team.",
+      "Franchisees can order supplies from the brand through a portal instead of calls and messages.",
+      "Royalty and fee calculations based on recorded sales reduce disputes.",
+      "Standard checklists and audits help every outlet follow the same brand rules.",
+      "Each franchisee should see only their own data, while head office sees all outlets."
+    ],
+    "content": [
+      "Franchise management software helps a brand run many outlets owned by different franchisees from one place. It covers outlet onboarding, supply orders from franchisees, royalty and fee tracking, stock, audits, training material and reports, so head office can see how every outlet is doing without chasing spreadsheets.",
+      "## Who this is for",
+      "This guide suits food and beverage brands, retail chains, salons, education and coaching brands, clinics and service businesses that grow through franchise outlets in Hyderabad and across India.",
+      "## Outlet and franchisee records",
+      "Each outlet record holds the franchisee's details, agreement dates, location, opening date, staff contacts and documents. Renewal reminders help the brand team act before agreements expire.",
+      "## Supply ordering portal",
+      "Franchisees can order raw materials, packaging and branded items from the brand or approved suppliers through a portal. Head office sees all orders, approves them, tracks dispatch and records payments, instead of handling requests over calls and messages.",
+      "## Sales, royalties and fees",
+      "When outlets record sales in the system or connect their billing, royalties and marketing fees can be calculated from those figures. Each franchisee sees what they owe and what they have paid, which reduces disputes.",
+      "## Stock and wastage",
+      "Outlet stock levels, wastage and transfers can be tracked so the brand can spot shortages, unusual usage or slow-moving items across the network.",
+      "## Audits and brand standards",
+      "Area managers can run digital checklists during visits, add photos and score each outlet. Issues found become tasks with due dates, and repeat problems are easy to spot.",
+      "## Training and announcements",
+      "New recipes, product launches, offers and policy updates can be shared with every outlet at once, with training material that new staff can open on their phone.",
+      "## Reports for head office",
+      "Dashboards compare outlets by sales, orders, audit scores and payments due, so the brand team knows where to focus support.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom software for businesses in Hyderabad and across India. We can build a franchise management system around how your brand works, with outlet records, a franchisee ordering portal, royalty tracking, audits and reports."
+    ],
+    "faqs": [
+      {
+        "question": "What does franchise management software do?",
+        "answer": "It helps a brand manage outlets, franchisee orders, royalties, stock, audits, training and reports across all franchise locations in one system."
+      },
+      {
+        "question": "Can franchisees order supplies through the system?",
+        "answer": "Yes. A franchisee portal lets outlets place orders, track dispatch and see payments, while head office approves and manages them."
+      },
+      {
+        "question": "Can royalties be calculated automatically?",
+        "answer": "Yes, when outlet sales are recorded in the system or linked from billing, royalties and fees can be calculated based on the agreed rules."
+      },
+      {
+        "question": "Will each franchisee see other outlets' data?",
+        "answer": "No. Access can be set so each franchisee sees only their own outlet, while head office and area managers see the outlets they manage."
+      }
+    ]
+  },
+  {
+    "slug": "google-analytics-4-guide-business-website",
+    "title": "Google Analytics 4 Guide for Businesses",
+    "excerpt": "What Google Analytics 4 shows about your website visitors, how to set it up properly and which reports help you get more enquiries.",
+    "description": "A practical Google Analytics 4 guide for businesses in Hyderabad and India: setup, key events, traffic sources, reports and tracking enquiries.",
+    "date": "2026-12-07",
+    "readTime": "6 min read",
+    "category": "Digital Marketing",
+    "service": "web-development",
+    "image": "/blog-covers/google-analytics-4-guide-business-website.jpg",
+    "keywords": [
+      "Google Analytics 4 guide",
+      "GA4 setup for business website",
+      "track website enquiries",
+      "GA4 key events",
+      "website analytics Hyderabad"
+    ],
+    "takeaways": [
+      "Google Analytics 4 shows how people find your website and what they do after they arrive.",
+      "Mark form submissions, calls to action and purchases as key events so you can measure results.",
+      "Traffic source reports show which channels bring visitors who actually enquire.",
+      "Cookie consent settings should be respected when analytics is set up.",
+      "A short monthly review is enough to spot what is working and what needs fixing."
+    ],
+    "content": [
+      "Google Analytics 4, or GA4, is Google's free analytics tool for websites and apps. It shows how many people visit your site, where they come from, which pages they view and which actions they take, such as submitting an enquiry form. Used well, it tells you which marketing efforts bring real leads.",
+      "## Who this is for",
+      "This guide suits business owners, marketing teams and anyone managing a company website who wants to understand visitors and measure enquiries, not just page views.",
+      "## Setting it up",
+      "Create a GA4 property and a web data stream for your domain using a Google account the business controls. Add the tracking tag to every page, either directly or through Google Tag Manager, and make sure it is added only once so visits are not counted twice.",
+      "## Key events that matter",
+      "GA4 records events such as page views and scrolls automatically. The events that matter most for a business are actions like enquiry form submissions, quote requests, sign-ups and purchases. Mark these as key events so reports show how many visitors complete them.",
+      "## Traffic sources",
+      "The acquisition reports show whether visitors came from Google search, ads, social media, email or other websites. Compare channels by key events, not only by visits, because a channel with fewer visitors may bring more enquiries.",
+      "## Pages and engagement",
+      "The pages report shows which pages get the most views and how engaged visitors are. Pages with many visits but few enquiries may need a clearer call to action or better content.",
+      "## Consent and privacy",
+      "If your website uses a cookie consent banner, analytics should follow the visitor's choice. Google's consent settings let the tag adjust what it stores based on that choice.",
+      "## Linking with other Google tools",
+      "Linking GA4 with Google Ads and Search Console lets you see ad results and search queries alongside on-site behaviour, which helps you judge what is worth spending on.",
+      "## A simple monthly routine",
+      "Once a month, check total visitors, key events, top traffic sources and top pages. Note any big changes and connect them to what changed on the site or in your marketing.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds and maintains websites for businesses in Hyderabad and across India. We can set up Google Analytics 4 with the right key events and consent settings, and help you read the reports to improve enquiries."
+    ],
+    "faqs": [
+      {
+        "question": "Is Google Analytics 4 free?",
+        "answer": "Yes. The standard version of Google Analytics 4 is free for websites and apps."
+      },
+      {
+        "question": "What is a key event in GA4?",
+        "answer": "It is an action you mark as important, such as an enquiry form submission or purchase, so reports show how many visitors complete it."
+      },
+      {
+        "question": "How is GA4 different from Search Console?",
+        "answer": "Search Console shows how your site appears in Google Search before people click. GA4 shows what visitors do on your site after they arrive, from any source."
+      },
+      {
+        "question": "Why are my visits counted twice?",
+        "answer": "This usually happens when the GA4 tag is added in two places, such as directly on the site and again in Tag Manager. Keep only one."
+      }
+    ]
+  },
+  {
     "slug": "optical-store-eyewear-software-india",
     "title": "Optical Store & Eyewear Software Guide",
     "excerpt": "How optical stores and eye clinics can use software for eye test records, prescriptions, frame and lens stock, orders, billing and reminders.",
