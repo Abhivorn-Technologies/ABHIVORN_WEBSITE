@@ -22,6 +22,130 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "leave-management-software-india",
+    "title": "Leave Management Software Guide",
+    "excerpt": "How companies can use leave management software for leave policies, applications, approvals, balances, holidays and payroll links.",
+    "description": "A guide for companies in Hyderabad and India on leave management software: leave policies, online applications, approvals, balances and payroll.",
+    "date": "2026-12-08",
+    "readTime": "6 min read",
+    "category": "HRMS",
+    "service": "hrms-software-development",
+    "image": "/blog-covers/leave-management-software-india.jpg",
+    "keywords": [
+      "leave management software India",
+      "leave management system Hyderabad",
+      "employee leave tracking",
+      "online leave application approval",
+      "HRMS leave module"
+    ],
+    "takeaways": [
+      "Leave rules such as types, yearly quotas, carry forward and encashment should be set up once in the system.",
+      "Employees apply for leave online and managers approve it with one click.",
+      "Live leave balances remove guesswork for both employees and HR.",
+      "A shared holiday calendar and team view help managers plan cover.",
+      "Linking approved leave to attendance and payroll avoids salary errors."
+    ],
+    "content": [
+      "Leave management software lets employees apply for leave online, managers approve it, and HR track every balance automatically. It replaces leave registers, emails and spreadsheets with one system that applies your leave policy the same way for everyone.",
+      "## Who this is for",
+      "This guide suits small and growing companies, factories, clinics, schools, retail chains and offices in Hyderabad and across India that want fewer leave disputes and less manual tracking.",
+      "## Setting up leave policies",
+      "HR defines leave types such as casual, sick, earned and unpaid leave, along with yearly quotas, monthly accrual, carry forward limits, encashment rules and probation rules. Different rules can apply to different locations, departments or employee grades.",
+      "## Applying and approving leave",
+      "Employees choose the leave type and dates from a web portal or mobile app, add a reason and attach documents if needed. The request goes to the right manager, who can approve or reject it, and the employee is notified straight away. Multi-level approval can be set where needed.",
+      "## Live leave balances",
+      "Every employee can see how much leave they have taken and how much remains. HR no longer has to answer balance questions by hand, and year-end carry forward or lapse is calculated by the system.",
+      "## Holidays and team calendar",
+      "A holiday calendar can be set per location. Managers see a team calendar showing who is on leave, so they can plan work and avoid too many people being away at the same time.",
+      "## Attendance and payroll links",
+      "When leave is linked to attendance, absent days are matched against approved leave automatically. Payroll then uses the correct paid and unpaid days, which reduces salary corrections.",
+      "## Reports for HR",
+      "Reports show leave taken by type, department and month, pending approvals and unusual patterns, helping HR review policy and staffing.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds HRMS and custom HR software for companies in Hyderabad and across India. We can build a leave management module around your policies, with online applications, approvals, balances, holiday calendars and links to attendance and payroll."
+    ],
+    "faqs": [
+      {
+        "question": "What does leave management software do?",
+        "answer": "It lets employees apply for leave online, routes requests to managers for approval, and tracks leave balances based on your company's leave policy."
+      },
+      {
+        "question": "Can different branches have different leave rules?",
+        "answer": "Yes. Leave types, quotas and holiday calendars can be set per location, department or employee grade."
+      },
+      {
+        "question": "Can leave be linked to payroll?",
+        "answer": "Yes. Approved leave can feed attendance and payroll so paid and unpaid days are calculated correctly."
+      },
+      {
+        "question": "Can employees apply for leave from their phone?",
+        "answer": "Yes. A mobile app or mobile-friendly portal lets employees apply, check balances and see approval status from their phone."
+      }
+    ]
+  },
+  {
+    "slug": "catering-business-software-india",
+    "title": "Catering Business Software Guide",
+    "excerpt": "How catering businesses can use software for enquiries, quotations, menus, event orders, kitchen planning, staff and payments.",
+    "description": "A guide for caterers in Hyderabad and India on software for enquiries, menu quotations, event bookings, kitchen planning, staff and payments.",
+    "date": "2026-12-08",
+    "readTime": "6 min read",
+    "category": "Custom Software",
+    "service": "custom-software-development",
+    "image": "/blog-covers/catering-business-software-india.jpg",
+    "keywords": [
+      "catering software India",
+      "catering management software Hyderabad",
+      "event catering booking system",
+      "catering quotation software",
+      "kitchen planning for caterers"
+    ],
+    "takeaways": [
+      "Every enquiry should be recorded with event date, guest count, venue and menu needs.",
+      "Menu-based quotations can be prepared quickly and sent to customers for approval.",
+      "Confirmed events should turn into kitchen plans with ingredient quantities.",
+      "Staff, vehicles and equipment can be assigned to each event in advance.",
+      "Advance payments and balances should be tracked for every booking."
+    ],
+    "content": [
+      "Catering business software helps caterers manage every event from first enquiry to final payment: menus, quotations, bookings, kitchen planning, staff, equipment and collections. It replaces notebooks and scattered messages with one calendar of events and one record per customer.",
+      "## Who this is for",
+      "This guide suits wedding and event caterers, corporate and office caterers, tiffin and meal services, and caterers serving functions in Hyderabad and across India.",
+      "## Enquiries and customer records",
+      "Each enquiry records the customer, event type, date, venue, guest count and food preferences. Follow-up reminders help the team respond quickly and avoid losing enquiries.",
+      "## Menus and quotations",
+      "Caterers can keep a menu library with dishes, packages and per-plate rates that they set. A quotation is built by choosing dishes and guest count, and can be shared with the customer as a PDF or link. Revisions are tracked until the customer confirms.",
+      "## Event bookings and calendar",
+      "Confirmed quotations become bookings on an event calendar. The team can see how many events fall on each date and avoid taking on more than the kitchen and staff can handle.",
+      "## Kitchen planning and purchase",
+      "From the confirmed menu and guest count, the system can work out ingredient quantities based on recipes the caterer defines. This helps with purchase lists and reduces both shortage and waste.",
+      "## Staff, vehicles and equipment",
+      "Cooks, servers, vehicles, utensils and counters can be assigned to each event, so managers know who and what is going where on busy days.",
+      "## Payments and accounts",
+      "Advances, part payments and final balances are recorded against each booking, with invoices and reminders for pending amounts. Reports show revenue by month and event type.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom software for businesses in Hyderabad and across India. We can build a catering management system around how your business works, with enquiries, menu quotations, an event calendar, kitchen planning and payment tracking."
+    ],
+    "faqs": [
+      {
+        "question": "What should catering software include?",
+        "answer": "Enquiry tracking, menu and quotation builder, event calendar, kitchen planning, staff and equipment assignment, and payment tracking."
+      },
+      {
+        "question": "Can it create quotations from our menu?",
+        "answer": "Yes. You keep your dishes and rates in the system, choose them for an event with the guest count, and share the quotation with the customer."
+      },
+      {
+        "question": "Can it calculate ingredient quantities?",
+        "answer": "Yes, when your recipes and portion sizes are set up, ingredient quantities can be worked out from the menu and guest count."
+      },
+      {
+        "question": "Can it track advances and balances?",
+        "answer": "Yes. Each booking records advances, part payments and the balance due, with reminders and invoices."
+      }
+    ]
+  },
+  {
     "slug": "franchise-management-software-india",
     "title": "Franchise Management Software Guide",
     "excerpt": "How franchise brands can use software to manage outlets, orders from franchisees, royalties, stock, audits and reports in one place.",
