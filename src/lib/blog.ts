@@ -22,6 +22,128 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "employee-exit-offboarding-software-india",
+    "title": "Employee Offboarding Software Guide",
+    "excerpt": "How companies can use software for resignations, notice periods, handover, asset return, clearances, full and final settlement and exit interviews.",
+    "description": "A guide for companies in Hyderabad and India on exit and offboarding software: resignations, notice period, clearances, assets and settlement.",
+    "date": "2026-12-09",
+    "readTime": "6 min read",
+    "category": "HRMS",
+    "service": "hrms-software-development",
+    "image": "/blog-covers/employee-exit-offboarding-software-india.jpg",
+    "keywords": [
+      "employee offboarding software India",
+      "exit management system Hyderabad",
+      "resignation and notice period tracking",
+      "full and final settlement process",
+      "HRMS exit module"
+    ],
+    "takeaways": [
+      "A clear online resignation and approval flow removes confusion about last working dates.",
+      "Department-wise clearance checklists make sure nothing is missed before an employee leaves.",
+      "Tracking company assets against each employee makes returns easy to verify.",
+      "Linking exit data to payroll helps HR prepare the full and final settlement correctly.",
+      "Exit interviews recorded in one place show patterns behind why people leave."
+    ],
+    "content": [
+      "Employee exit and offboarding software manages everything that happens when someone leaves a company: the resignation, notice period, work handover, asset return, department clearances, full and final settlement, documents and the exit interview. It replaces scattered emails and paper clearance forms with one tracked process.",
+      "## Who this is for",
+      "This guide suits growing companies, IT and service firms, factories, hospitals, schools and retail chains in Hyderabad and across India where several departments are involved every time an employee leaves.",
+      "## Resignation and approval",
+      "Employees submit their resignation online with a reason and a proposed last working day. The reporting manager and HR review it, and the system calculates the last working day from the notice period in the employee's policy. Any notice period waiver or buyout is recorded with its approval.",
+      "## Handover and clearance checklists",
+      "Each department, such as IT, admin, finance and the employee's own team, gets its own checklist. IT confirms that access has been removed, admin confirms ID cards and keys, and finance checks advances or dues. HR can see which clearances are still pending at a glance.",
+      "## Asset return",
+      "When laptops, phones, SIM cards, uniforms or tools are issued against each employee, the exit process can list exactly what needs to come back. Returned items are marked off, and anything missing is flagged before the final settlement.",
+      "## Full and final settlement",
+      "Linked to attendance, leave and payroll, the system can bring together the salary for days worked, leave encashment as per your policy, recoveries and other items, so HR and finance can review and approve the settlement in one place.",
+      "## Documents and exit interviews",
+      "Relieving and experience letters can be generated from templates once clearances are complete. Exit interview answers are stored with the record, and reports show common reasons for leaving by department or role.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds HRMS and custom HR software for companies in Hyderabad and across India. We can build an exit and offboarding module around your policies, with resignation approvals, clearance checklists, asset tracking, settlement workflows and exit interviews."
+    ],
+    "faqs": [
+      {
+        "question": "What does offboarding software do?",
+        "answer": "It manages an employee's exit from resignation to final settlement, including notice period, handover, asset return, department clearances, documents and exit interviews."
+      },
+      {
+        "question": "Can it calculate the last working day?",
+        "answer": "Yes. Based on the notice period in the employee's policy and any approved waiver, the system can work out the last working day."
+      },
+      {
+        "question": "Can it help with full and final settlement?",
+        "answer": "Yes, when it is linked to attendance, leave and payroll, it can bring together the amounts HR and finance need to review and approve the settlement."
+      },
+      {
+        "question": "Can relieving letters be generated automatically?",
+        "answer": "Yes. Letters can be created from your templates once all clearances are marked complete."
+      }
+    ]
+  },
+  {
+    "slug": "business-website-homepage-content-guide",
+    "title": "What to Put on Your Business Homepage",
+    "excerpt": "A practical guide to business homepage content: a clear headline, services, proof, calls to action and answers that help visitors and search engines.",
+    "description": "A guide for businesses in Hyderabad and India on homepage content: headline, services, proof, calls to action, FAQs and contact details.",
+    "date": "2026-12-09",
+    "readTime": "6 min read",
+    "category": "Web Development",
+    "service": "web-development",
+    "image": "/blog-covers/business-website-homepage-content-guide.jpg",
+    "keywords": [
+      "business website homepage content",
+      "homepage design tips India",
+      "website content writing Hyderabad",
+      "homepage call to action",
+      "what to include on a business website"
+    ],
+    "takeaways": [
+      "The first screen should say what you do, who it is for and where you work in one clear line.",
+      "List your main services with a short description and a link to each service page.",
+      "Use only real proof, such as actual projects and genuine customer feedback.",
+      "Give one clear main call to action and repeat it down the page.",
+      "Answer common questions plainly so visitors, search engines and AI assistants understand you."
+    ],
+    "content": [
+      "A business homepage should tell a visitor within a few seconds what you do, who you do it for and what they should do next. Everything else on the page supports those three answers. A clear homepage helps visitors enquire and helps search engines and AI assistants understand your business.",
+      "## Who this is for",
+      "This guide suits small and growing businesses, service providers, clinics, manufacturers and startups in Hyderabad and across India that are building a new website or rewriting an existing one.",
+      "## A clear headline",
+      "The first screen should carry one plain headline about what you offer and for whom, with a short line underneath adding your location or main benefit. Avoid vague slogans that could belong to any company.",
+      "## Your main services",
+      "Show your key services as short blocks, each with one or two sentences and a link to its own detailed page. This helps visitors find what they need and gives search engines a clear map of your site.",
+      "## Real proof",
+      "Show real work: project examples, client names you have permission to use, genuine reviews or certifications. Never add made-up numbers or testimonials, as they damage trust when visitors notice.",
+      "## One main call to action",
+      "Choose the one action you most want, such as requesting a quote or booking a consultation, and make it easy to find at the top and again further down the page. A short enquiry form often works better than a long one.",
+      "## Answers to common questions",
+      "A small FAQ section answers what customers usually ask, such as which areas you serve, how the process works and how to get started. Plain answers also help your business appear in AI search results.",
+      "## Contact and trust details",
+      "Include your business name, address or service area, email and a contact form, plus links to your privacy policy and terms. Keep these details the same as on your Google Business Profile.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies designs and builds business websites in Hyderabad and across India. We can help you plan homepage content, structure service pages and build a fast, clear website that turns visitors into enquiries."
+    ],
+    "faqs": [
+      {
+        "question": "What should be at the top of a business homepage?",
+        "answer": "A clear headline saying what you do and for whom, a short supporting line, and one main call to action such as requesting a quote."
+      },
+      {
+        "question": "How long should a homepage be?",
+        "answer": "Long enough to cover your services, proof, a call to action, common questions and contact details, with each section kept short and easy to scan."
+      },
+      {
+        "question": "Should I add testimonials to my homepage?",
+        "answer": "Yes, if they are genuine and you have permission to use them. Never use made-up reviews or numbers."
+      },
+      {
+        "question": "Does homepage content affect SEO?",
+        "answer": "Yes. Clear text about your services and location, links to service pages and plain answers to common questions help search engines understand your business."
+      }
+    ]
+  },
+  {
     "slug": "leave-management-software-india",
     "title": "Leave Management Software Guide",
     "excerpt": "How companies can use leave management software for leave policies, applications, approvals, balances, holidays and payroll links.",
