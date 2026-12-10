@@ -22,6 +22,130 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "app-store-optimization-aso-guide-india",
+    "title": "App Store Optimization (ASO) Guide",
+    "excerpt": "How to help more people find and install your app on Google Play and the App Store with better names, descriptions, screenshots and ratings.",
+    "description": "An app store optimization guide for businesses in Hyderabad and India: app name, keywords, description, screenshots, ratings and updates.",
+    "date": "2026-12-10",
+    "readTime": "6 min read",
+    "category": "Mobile Apps",
+    "service": "mobile-app-development",
+    "image": "/blog-covers/app-store-optimization-aso-guide-india.jpg",
+    "keywords": [
+      "app store optimization India",
+      "ASO guide Google Play",
+      "increase app downloads",
+      "App Store listing tips",
+      "mobile app marketing Hyderabad"
+    ],
+    "takeaways": [
+      "App store optimization improves how easily people find your app and decide to install it.",
+      "The app name, short description and full description should use the words your users search for.",
+      "Clear screenshots and a short video show what the app does before people install it.",
+      "Ratings and reviews affect both visibility and trust, so ask happy users at the right moment.",
+      "Regular updates, fixed bugs and fast loading keep users and store rankings healthy."
+    ],
+    "content": [
+      "App store optimization, or ASO, is the work of improving your app's listing on Google Play and the Apple App Store so more people find it in search and choose to install it. It covers the app name, descriptions, keywords, screenshots, ratings, reviews and app quality.",
+      "## Who this is for",
+      "This guide suits businesses, startups and service providers in Hyderabad and across India that have launched an app, or are about to, and want more installs without relying only on paid ads.",
+      "## App name and keywords",
+      "Choose an app name that is easy to remember and, where it fits naturally, includes a word that describes what the app does. On the App Store, use the keyword field for the terms customers actually search for. Avoid stuffing names with keywords, as stores may reject or rank down such listings.",
+      "## Descriptions that answer questions",
+      "The short description and the first lines of the full description matter most, because many people read only those. Say plainly what the app does, who it is for and the main benefit. Use the rest of the description to explain key features in simple language.",
+      "## Screenshots and video",
+      "Screenshots are often what convinces someone to install. Show the most useful screens first, add a short caption on each, and keep them up to date with the current design. A short preview video can show how the app works in a few seconds.",
+      "## Ratings and reviews",
+      "Ask for a rating after a user completes something useful, not on first launch. Reply politely to reviews, fix the problems people mention, and thank users when an update solves their issue.",
+      "## Local language and region",
+      "If your users speak Telugu, Hindi or other languages, consider translated listings for those markets. Make sure the app's region and category settings match where and how people will look for it.",
+      "## App quality and updates",
+      "Crashes, slow loading and large app sizes lead to uninstalls and poor reviews. Regular updates with clear release notes show users and stores that the app is actively maintained.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies designs and builds mobile apps for businesses in Hyderabad and across India. We can help prepare store listings, screenshots and release plans, and keep your app fast and stable after launch."
+    ],
+    "faqs": [
+      {
+        "question": "What is app store optimization?",
+        "answer": "It is the process of improving your app's store listing, such as name, descriptions, keywords, screenshots and ratings, so more people find and install it."
+      },
+      {
+        "question": "Is ASO the same on Google Play and the App Store?",
+        "answer": "The basics are similar, but the stores use different fields. Google Play reads the full description for keywords, while the App Store has a separate keyword field."
+      },
+      {
+        "question": "How can I get more app ratings?",
+        "answer": "Ask users for a rating after they complete a useful action in the app, make rating easy, and respond to reviews and feedback."
+      },
+      {
+        "question": "Do app updates help ASO?",
+        "answer": "Yes. Updates that fix bugs and improve speed lead to better reviews and fewer uninstalls, which helps how your app performs in the store."
+      }
+    ]
+  },
+  {
+    "slug": "coaching-tuition-centre-management-software-india",
+    "title": "Coaching Centre Management Software",
+    "excerpt": "How coaching and tuition centres can use software for admissions, batches, attendance, fees, tests, results and parent updates.",
+    "description": "A guide for coaching and tuition centres in Hyderabad and India on software for admissions, batches, attendance, fee collection and test results.",
+    "date": "2026-12-10",
+    "readTime": "6 min read",
+    "category": "Custom Software",
+    "service": "custom-software-development",
+    "image": "/blog-covers/coaching-tuition-centre-management-software-india.jpg",
+    "keywords": [
+      "coaching centre management software India",
+      "tuition management software Hyderabad",
+      "coaching institute fee management",
+      "student attendance and batch software",
+      "coaching centre app"
+    ],
+    "takeaways": [
+      "One system can hold every enquiry, admission, batch and student record.",
+      "Batch-wise timetables and attendance help staff and parents know who attended.",
+      "Fee plans, instalments and reminders reduce missed or late payments.",
+      "Test marks and progress reports can be shared with students and parents.",
+      "A parent and student app or portal cuts down routine calls to the office."
+    ],
+    "content": [
+      "Coaching centre management software helps tuition centres and coaching institutes run admissions, batches, attendance, fees, tests and parent communication from one place. It replaces registers and spreadsheets so staff spend less time on paperwork and more on teaching.",
+      "## Who this is for",
+      "This guide suits tuition centres, competitive exam coaching institutes, language and skill training centres, and multi-branch education brands in Hyderabad and across India.",
+      "## Enquiries and admissions",
+      "Every enquiry is recorded with the course of interest and a follow-up date, so counsellors do not lose track. When a student joins, their details, documents, course and batch are saved in one record.",
+      "## Batches and timetables",
+      "Courses can be split into batches with their own timings, rooms and faculty. Staff can see clashes before scheduling, and students see their timetable in the app or portal.",
+      "## Attendance",
+      "Faculty mark attendance batch-wise from a phone or computer. Parents can be notified when a student is absent, and reports show attendance trends by student or batch.",
+      "## Fees and instalments",
+      "Fee plans, discounts and instalment schedules you define are attached to each student. The system tracks payments, sends reminders for dues, issues receipts and can connect to an online payment gateway.",
+      "## Tests and results",
+      "Marks from class tests and mock exams are entered once and turned into progress reports. Students and parents can see results and how performance changes over time.",
+      "## Parent and student app",
+      "A simple app or portal lets students and parents see timetables, attendance, fees due, results, study material and announcements, which reduces routine calls to the office.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom software and mobile apps for businesses in Hyderabad and across India. We can build a coaching centre management system around how your institute works, with admissions, batches, attendance, fees, results and a parent and student app."
+    ],
+    "faqs": [
+      {
+        "question": "What does coaching centre software do?",
+        "answer": "It manages enquiries, admissions, batches, timetables, attendance, fees, tests, results and communication with students and parents in one system."
+      },
+      {
+        "question": "Can it handle fee instalments?",
+        "answer": "Yes. You can set fee plans and instalment dates per student, track payments, send reminders and issue receipts."
+      },
+      {
+        "question": "Can parents see attendance and results?",
+        "answer": "Yes. A parent app or portal can show attendance, test results, fees due and announcements."
+      },
+      {
+        "question": "Does it work for multiple branches?",
+        "answer": "Yes. Branches can share one system with separate batches, staff and reports, while head office sees all branches together."
+      }
+    ]
+  },
+  {
     "slug": "employee-exit-offboarding-software-india",
     "title": "Employee Offboarding Software Guide",
     "excerpt": "How companies can use software for resignations, notice periods, handover, asset return, clearances, full and final settlement and exit interviews.",
