@@ -22,6 +22,135 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "ai-visual-quality-inspection-manufacturing-india",
+    "title": "AI Visual Quality Inspection for Factories",
+    "excerpt": "How camera-based AI inspection works on a production line, where it helps, where it doesn't, and how Indian manufacturers can start with a small pilot.",
+    "description": "A plain guide to AI visual quality inspection for Indian manufacturers: how it works, where it fits, data needs, and how to run a small pilot first.",
+    "date": "2026-12-11",
+    "readTime": "6 min read",
+    "category": "AI",
+    "service": "ai-development",
+    "image": "/blog-covers/ai-visual-quality-inspection-manufacturing-india.jpg",
+    "keywords": [
+      "AI visual inspection",
+      "AI quality control manufacturing",
+      "defect detection software India",
+      "computer vision for factories",
+      "AI development Hyderabad"
+    ],
+    "takeaways": [
+      "AI visual inspection uses cameras and a trained model to flag defects that people currently catch by eye.",
+      "It works best on repeatable products with clear, visible defects and steady lighting.",
+      "The biggest effort is collecting and labelling good and bad sample images, not the software screens.",
+      "Start with one product and one defect type, and keep a person checking the AI's calls during the pilot.",
+      "Connect results to your existing records so rejects, reasons and trends are visible to supervisors."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for owners and plant heads of small and mid-sized manufacturing units in Hyderabad and across India who inspect parts, packaging or finished goods by eye and want to know whether AI can help.",
+      "## What AI visual inspection actually does",
+      "A camera takes a picture of each item as it passes a fixed point. A trained model looks at the picture and decides whether it matches what a good item looks like. If it spots a scratch, a missing label, a wrong colour or a crack, it flags the item, records the reason and can signal an operator or a reject mechanism.",
+      "It does not replace your quality process. It takes over the repetitive looking, so your inspectors can focus on borderline cases and root causes.",
+      "## Where it fits well",
+      "- Products that look the same every time, such as bottles, cartons, castings, printed labels or PCBs.\n- Defects that are visible in a photo: dents, cracks, smudges, missing parts, misaligned labels.\n- Lines where inspection is slow, tiring or inconsistent between shifts.\n- Situations where you need a photo record of every reject for customers or audits.",
+      "## Where it struggles",
+      "- Defects that are inside the product or need touch, smell or measurement to find.\n- Products that change shape, size or colour a lot from batch to batch.\n- Lines with poor or changing lighting, dust on lenses or heavy vibration, unless these are fixed first.\n- Defects so rare that you cannot collect enough example images.",
+      "## What you need before starting",
+      "- Sample images: a good number of photos of normal items and of each defect type you care about, taken in the same setup the camera will use.\n- Clear defect definitions: your inspectors and the AI need to agree on what counts as a reject.\n- A stable camera position and lighting.\n- Someone on the floor who owns the pilot and reviews the AI's decisions daily.",
+      "## How to run a small pilot",
+      "1. Pick one product and one or two defect types that cost you the most.\n2. Mount a camera and collect images for a few weeks of normal production.\n3. Label the images as good or defective, with the defect type.\n4. Train a first model and run it alongside your inspectors, without letting it reject anything on its own.\n5. Compare the AI's calls with your inspectors' calls and review every disagreement.\n6. Only when you trust it, let it flag or divert items automatically, and keep sampling its decisions.",
+      "## Making the results useful",
+      "Detection on its own is half the value. Store every flagged image with the time, line, batch and defect type, and show daily and weekly counts on a simple dashboard. Supervisors can then see which shift, machine or supplier batch produces the most rejects and act on it.",
+      "## Common mistakes",
+      "- Starting with every product and every defect at once.\n- Training on photos taken with a phone in different light from the real line.\n- Letting the system reject items before it has been checked against people.\n- Not planning who will relabel images when the product or packaging changes.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom AI solutions for businesses in Hyderabad and across India. For visual inspection, we help you scope a pilot, set up image collection and labelling, build and test the model, and connect the results to a dashboard or your existing systems. Share your product and the defects you want to catch, and we will tell you honestly whether AI is a good fit."
+    ],
+    "faqs": [
+      {
+        "question": "Can AI inspection fully replace human inspectors?",
+        "answer": "Usually not at first. It works best as a first filter that handles routine checks, while people review borderline items and handle defects the camera cannot see."
+      },
+      {
+        "question": "How many images do we need to start?",
+        "answer": "It depends on how varied your product and defects are. A pilot normally starts with a few hundred clear examples per defect type and grows as the model is tested on the line."
+      },
+      {
+        "question": "Do we need special cameras?",
+        "answer": "Not always. Many pilots start with a fixed industrial or good-quality camera and controlled lighting. The right choice depends on item size, line speed and defect size."
+      },
+      {
+        "question": "What happens when our product design changes?",
+        "answer": "The model needs new example images of the changed product and a retraining round. Plan for this as part of normal maintenance."
+      }
+    ]
+  },
+  {
+    "slug": "website-contact-form-spam-protection-guide",
+    "title": "Stop Contact Form Spam on Your Website",
+    "excerpt": "Spam enquiries waste your team's time and hide real leads. Here are practical, layered ways to cut contact form spam without annoying genuine visitors.",
+    "description": "Practical ways to stop contact form spam on a business website: honeypots, rate limits, validation and checks that keep real leads flowing.",
+    "date": "2026-12-11",
+    "readTime": "6 min read",
+    "category": "Web Development",
+    "service": "web-development",
+    "image": "/blog-covers/website-contact-form-spam-protection-guide.jpg",
+    "keywords": [
+      "contact form spam",
+      "stop website form spam",
+      "website lead form protection",
+      "spam enquiries business website",
+      "web development Hyderabad"
+    ],
+    "takeaways": [
+      "Most form spam comes from automated bots, so quiet checks that bots fail are the first line of defence.",
+      "Use several light layers together: a hidden honeypot field, timing checks, rate limits and server-side validation.",
+      "Visible challenges should be a last resort because they also slow down real customers.",
+      "Never trust browser-only checks; validate every submission again on the server.",
+      "Watch your lead inbox weekly and adjust rules so genuine enquiries are never blocked."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for business owners and marketing teams in Hyderabad and across India whose website enquiry form brings in junk messages, fake leads or link spam, and who want to fix it without losing real customers.",
+      "## Why contact forms attract spam",
+      "Any public form is found quickly by automated bots that crawl the web and submit text into every field they see. Some want to post links, some test stolen email addresses, and some simply fill forms at random. A smaller share comes from people manually pasting sales pitches. Each type needs a slightly different fix.",
+      "## Layer 1: a hidden honeypot field",
+      "Add an extra field that is hidden from people but visible in the page code. Real visitors never fill it. Many bots fill every field, so any submission with that field filled can be quietly discarded. It costs your customers nothing.",
+      "## Layer 2: timing checks",
+      "People take a few seconds at least to read and fill a form. Record when the form was loaded and reject submissions that arrive impossibly fast. Keep the threshold gentle so quick, genuine users are not blocked.",
+      "## Layer 3: rate limits",
+      "Limit how many submissions can come from the same source in a short period. This stops one bot from flooding your inbox with hundreds of entries in a minute.",
+      "## Layer 4: server-side validation",
+      "- Check that the email field looks like a real email and the name field is not a web link.\n- Reject messages packed with many links, or set them aside for review.\n- Limit message length to something sensible.\n- Repeat every check on the server, because browser-only checks are easy for bots to skip.",
+      "## Layer 5: a challenge, only if needed",
+      "If spam still gets through after the quiet layers, add a challenge step, ideally one that runs invisibly for most visitors and only asks a question when traffic looks suspicious. Visible puzzles on every submission reduce genuine enquiries, especially on mobile.",
+      "## Keep real leads safe",
+      "- Send flagged messages to a separate folder or tag instead of deleting them, at least at first.\n- Review that folder weekly so you can spot any real customer who was wrongly caught.\n- If you run ads to a landing page, track form submissions as conversions only after spam checks, so your ad platform learns from real leads.",
+      "## Common mistakes",
+      "- Relying on a single check and assuming the problem is solved.\n- Adding a hard visible puzzle that frustrates customers on phones.\n- Deleting flagged messages with no way to recover a real enquiry.\n- Showing an email address in plain text on the page, which invites a different kind of spam.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds and maintains business websites and landing pages for companies in Hyderabad and across India. We can review your enquiry forms, add layered spam protection, and make sure genuine leads reach your team and your ad tracking cleanly. Tell us what kind of spam you are seeing and we will suggest the lightest fix that works."
+    ],
+    "faqs": [
+      {
+        "question": "What is the easiest first step against form spam?",
+        "answer": "A hidden honeypot field plus server-side validation. Both are invisible to real visitors and stop a large share of automated bots."
+      },
+      {
+        "question": "Will a visible challenge hurt my leads?",
+        "answer": "It can. Every extra step adds friction, especially on mobile. Use it only when quieter checks are not enough, and prefer options that only challenge suspicious traffic."
+      },
+      {
+        "question": "Why do I still get some spam after adding protection?",
+        "answer": "Some spam is typed by real people, which automated checks cannot fully stop. Filtering by links, keywords and review folders helps manage what is left."
+      },
+      {
+        "question": "Can spam affect my Google Ads results?",
+        "answer": "Yes. If spam submissions are counted as conversions, your campaigns may optimise toward bad traffic. Count conversions only after spam checks pass."
+      }
+    ]
+  },
+  {
     "slug": "app-store-optimization-aso-guide-india",
     "title": "App Store Optimization (ASO) Guide",
     "excerpt": "How to help more people find and install your app on Google Play and the App Store with better names, descriptions, screenshots and ratings.",
