@@ -22,6 +22,132 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "website-backup-guide-small-business",
+    "title": "Website Backup Guide for Small Businesses",
+    "excerpt": "A hacked, broken or deleted website can take your enquiries offline. Here is a simple backup plan any small business can follow, and how to test it.",
+    "description": "A simple website backup plan for small businesses in India: what to back up, how often, where to store copies, and how to test a restore.",
+    "date": "2026-12-12",
+    "readTime": "6 min read",
+    "category": "Web Development",
+    "service": "web-development",
+    "image": "/blog-covers/website-backup-guide-small-business.jpg",
+    "keywords": [
+      "website backup",
+      "website backup plan small business",
+      "website restore",
+      "website disaster recovery India",
+      "website maintenance Hyderabad"
+    ],
+    "takeaways": [
+      "A backup is only useful if you can restore from it, so test a restore regularly.",
+      "Back up the website files, the database, uploaded media and key settings, not just one of them.",
+      "Keep at least one copy outside your hosting account so one failure cannot wipe everything.",
+      "Match how often you back up to how often the site changes; busy online stores need more frequent backups.",
+      "Write down who restores the site and how, so you are not working it out during an outage."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for owners and managers of small businesses in Hyderabad and across India who depend on their website for enquiries or online orders and want a simple, reliable way to recover if something goes wrong.",
+      "## Why backups matter",
+      "Websites break for ordinary reasons: a bad update, an expired hosting plan, a deleted file, a hacked password or a server problem at the hosting company. When that happens, a recent, working backup is the difference between a short outage and rebuilding the site from scratch.",
+      "## What to back up",
+      "- Website files: the pages, templates, scripts and images that make up the site.\n- The database: products, orders, blog posts, form entries and user accounts often live here.\n- Uploaded media: photos, PDFs and documents added through the admin panel.\n- Settings and access details: domain, DNS, email and hosting configuration, recorded safely so you can rebuild them.",
+      "## How often to back up",
+      "- A brochure site that changes rarely can be backed up weekly and after every update.\n- A site with a blog or regular content updates should be backed up at least daily.\n- An online store or booking site that takes orders through the day needs more frequent database backups, so you lose as little order data as possible.",
+      "## Where to keep backups",
+      "Follow a simple rule: keep more than one copy, in more than one place. A backup stored only on the same server as the website disappears if that server or hosting account fails. Keep at least one copy in separate cloud storage that the website itself cannot delete, and keep older versions for a few weeks so you can go back before a problem started.",
+      "## Test your restore",
+      "1. Pick a recent backup.\n2. Restore it to a separate test location, not over your live site.\n3. Check that pages load, forms submit, images appear and the admin panel works.\n4. Note how long it took and any steps that were unclear.\n5. Repeat this every few months and after major changes to the site.",
+      "## Write a short recovery plan",
+      "Keep a one-page note covering who is responsible for restoring the site, where the backups are, how to access them, and who to contact at your hosting and domain providers. Store it somewhere your team can reach even if the website and its email are down.",
+      "## Common mistakes",
+      "- Relying only on the hosting company's backups without knowing how often they run or how to restore them.\n- Backing up files but not the database, or the other way round.\n- Never testing a restore until the day it is needed.\n- Keeping the only copy inside the same account that was hacked.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds and maintains business websites and online stores for companies in Hyderabad and across India. As part of website maintenance, we can set up automated backups, store copies safely off the server, test restores and write a recovery plan your team can follow. Tell us how your site is hosted today and we will suggest a backup setup that fits."
+    ],
+    "faqs": [
+      {
+        "question": "Does my hosting company already back up my website?",
+        "answer": "Many do, but how often, how long backups are kept and how easy they are to restore varies. Check your plan, and keep at least one copy of your own outside the hosting account."
+      },
+      {
+        "question": "How long should I keep old backups?",
+        "answer": "Keeping a few weeks of versions is a sensible starting point, so you can go back to a point before a problem such as a hack or bad update started."
+      },
+      {
+        "question": "Can backups slow down my website?",
+        "answer": "Large backups running during busy hours can add load. Scheduling them at quiet times and backing up only what changed helps avoid this."
+      },
+      {
+        "question": "What should I do first if my site is hacked?",
+        "answer": "Change passwords for hosting, admin and domain accounts, take the site offline if needed, then restore from a clean backup taken before the problem and fix the weakness that let it happen."
+      }
+    ]
+  },
+  {
+    "slug": "push-notification-guide-business-apps",
+    "title": "Push Notification Guide for Business Apps",
+    "excerpt": "Push notifications can bring users back to your app or push them to switch you off. Here is how to plan useful notifications that people keep turned on.",
+    "description": "How to plan push notifications for a business app in India: when to ask permission, what to send, timing, frequency and how to measure results.",
+    "date": "2026-12-12",
+    "readTime": "6 min read",
+    "category": "Mobile Apps",
+    "service": "mobile-app-development",
+    "image": "/blog-covers/push-notification-guide-business-apps.jpg",
+    "keywords": [
+      "push notifications",
+      "push notification strategy",
+      "mobile app engagement",
+      "app notifications India",
+      "mobile app development Hyderabad"
+    ],
+    "takeaways": [
+      "Ask for notification permission after the user sees value, not on the first screen.",
+      "Send notifications that help the user, such as order updates and reminders, before promotional ones.",
+      "Let users choose the types of notifications they want instead of an all-or-nothing switch.",
+      "Respect local time and keep frequency low; too many messages lead to app uninstalls.",
+      "Measure opens, opt-outs and actions taken, and drop messages that do not earn their place."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for businesses in Hyderabad and across India that have a mobile app, or are planning one, and want to use push notifications to keep customers engaged without annoying them.",
+      "## What push notifications are good for",
+      "A push notification is a short message that appears on a user's phone even when the app is closed. Used well, it saves the user effort: telling them an order has shipped, an appointment is tomorrow or a payment is due. Used badly, it trains people to ignore your app or turn notifications off.",
+      "## Ask for permission at the right moment",
+      "Many apps ask for notification permission the moment they open, before the user knows why. A better approach is to explain the benefit first, for example after a user places an order, and then ask if they want delivery updates. Users who understand the reason are more likely to say yes.",
+      "## Start with helpful messages",
+      "- Transactional: order confirmations, delivery updates, payment receipts.\n- Reminders: appointments, renewals, items left in a cart, tasks due.\n- Account alerts: login from a new device, password changes.\n- Promotional: offers and new products, sent sparingly and only to users who opted in.",
+      "## Give users control",
+      "Offer a simple settings screen where users can turn categories on or off, such as order updates, reminders and offers. People who can switch off promotions often keep the useful alerts, instead of disabling everything.",
+      "## Timing and frequency",
+      "- Send at sensible local times and avoid late night or very early messages unless they are urgent.\n- Set a cap on how many promotional notifications a user receives in a week.\n- Trigger messages from what the user did, such as an abandoned cart, rather than blasting everyone at once.\n- Keep the text short, clear and specific, and open the right screen when tapped.",
+      "## Measure and improve",
+      "Track how many notifications are delivered, opened and acted on, and watch opt-out and uninstall rates after each campaign. Test one change at a time, such as wording or send time, and keep what works. If a message type rarely gets opened, stop sending it.",
+      "## Common mistakes",
+      "- Asking for permission on the very first screen.\n- Sending the same promotion to every user at the same time.\n- Opening the app's home screen instead of the order or offer the message mentioned.\n- Putting sensitive personal details in the notification text, which can appear on a locked screen.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies designs and builds mobile apps for businesses in Hyderabad and across India. We can plan your notification strategy, build permission prompts and preference settings, connect notifications to orders, bookings or reminders, and set up tracking so you can see what works. Share your app idea or current app and we will suggest where notifications can genuinely help your users."
+    ],
+    "faqs": [
+      {
+        "question": "Are push notifications free to send?",
+        "answer": "Sending through the platform notification services is generally possible without per-message charges, but the tools and setup around them, such as segmentation and analytics, may add cost depending on how they are built."
+      },
+      {
+        "question": "How many notifications should we send?",
+        "answer": "There is no single number. Start low, send mostly helpful messages, and watch opt-out and uninstall rates. If they rise, reduce frequency."
+      },
+      {
+        "question": "Can we send notifications to users who haven't opened the app in weeks?",
+        "answer": "Yes, if they still have the app installed and notifications enabled. A relevant, personal reason to return works better than a generic offer."
+      },
+      {
+        "question": "Do web apps support push notifications too?",
+        "answer": "Many browsers support web push notifications for websites and web apps, with some differences between devices. We can advise on what will work for your users."
+      }
+    ]
+  },
+  {
     "slug": "ai-visual-quality-inspection-manufacturing-india",
     "title": "AI Visual Quality Inspection for Factories",
     "excerpt": "How camera-based AI inspection works on a production line, where it helps, where it doesn't, and how Indian manufacturers can start with a small pilot.",
