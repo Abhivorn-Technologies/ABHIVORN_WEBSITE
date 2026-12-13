@@ -22,6 +22,132 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "employee-self-service-portal-hrms-india",
+    "title": "Employee Self-Service Portal Guide",
+    "excerpt": "An employee self-service portal lets staff handle payslips, leave and profile updates themselves. Here is what to include and how to roll one out in India.",
+    "description": "What an employee self-service portal should include for Indian companies: payslips, leave, attendance, documents, approvals and a smooth rollout.",
+    "date": "2026-12-13",
+    "readTime": "6 min read",
+    "category": "HRMS",
+    "service": "hrms-software-development",
+    "image": "/blog-covers/employee-self-service-portal-hrms-india.jpg",
+    "keywords": [
+      "employee self-service portal",
+      "ESS portal India",
+      "HRMS self-service",
+      "employee portal software",
+      "HRMS development Hyderabad"
+    ],
+    "takeaways": [
+      "A self-service portal lets employees view and update their own HR information without emailing HR for every request.",
+      "Start with the requests HR handles most often, such as payslips, leave balances and document downloads.",
+      "Approvals should route automatically to the right manager, with clear status for the employee.",
+      "Make it work well on mobile, since many employees will use it from their phones.",
+      "Control who can see what, because the portal holds personal and salary information."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for HR heads, founders and operations managers at growing companies in Hyderabad and across India who spend too much time answering routine employee questions and want staff to help themselves.",
+      "## What a self-service portal does",
+      "An employee self-service portal is the part of an HR system that employees use directly. Instead of asking HR for a payslip, a leave balance or a letter, they log in and get it themselves. HR still sets the rules and approves what needs approval, but the back-and-forth emails and spreadsheets shrink.",
+      "## Features to start with",
+      "- Payslips and tax documents to view and download.\n- Leave balance, leave requests and the status of each request.\n- Attendance view, including corrections that need approval.\n- Profile updates such as address, emergency contact and bank details, with HR approval for sensitive changes.\n- Company policies, holiday calendar and announcements in one place.\n- Requests for letters, such as experience or address proof letters.",
+      "## Approvals and workflows",
+      "Requests should go to the right person automatically, usually the reporting manager first and HR second where needed. Employees should see whether a request is pending, approved or rejected, and managers should be able to approve from their phone. Clear rules on who approves what avoid requests getting stuck.",
+      "## Mobile first",
+      "Many employees, especially field and shop-floor staff, may not sit at a computer. A portal that works smoothly on a phone, with simple screens and quick logins, gets used far more than one designed only for desktops.",
+      "## Privacy and access",
+      "- Employees should see only their own records.\n- Managers should see only what they need for their team, such as leave and attendance, not salaries unless policy allows it.\n- Changes to bank details and other sensitive fields should be logged and verified.\n- Former employees should lose access at the right time, while still being able to get documents they are entitled to through HR.",
+      "## Rolling it out",
+      "1. List the ten most common HR requests and make sure the portal covers them.\n2. Clean up employee data before launch so people see correct information.\n3. Start with one department or location, gather feedback and fix issues.\n4. Share a short how-to guide and a contact for help.\n5. Gradually route routine requests to the portal instead of email.",
+      "## Common mistakes",
+      "- Launching with incomplete or wrong employee data, which destroys trust on day one.\n- Too many features at once, making the portal confusing.\n- No clear approval rules, so requests sit without action.\n- Ignoring mobile users.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds custom HRMS and employee portals for businesses in Hyderabad and across India. We can design a self-service portal around your leave, attendance and payroll rules, connect it with your existing HR data, and set up approvals and access controls that fit your organisation. Tell us which HR requests take most of your team's time and we will suggest where to start."
+    ],
+    "faqs": [
+      {
+        "question": "Do we need a full HRMS to have a self-service portal?",
+        "answer": "A portal needs reliable HR data behind it, such as employee records, leave and payroll. That can be a full HRMS or a smaller system connected to what you already use."
+      },
+      {
+        "question": "Can employees update their bank details themselves?",
+        "answer": "They can request the change through the portal, but it is safer to have HR verify and approve sensitive changes like bank details before they take effect."
+      },
+      {
+        "question": "Will managers be able to approve leave on mobile?",
+        "answer": "Yes, a well-designed portal lets managers review and approve requests from their phone, with notifications when something is waiting."
+      },
+      {
+        "question": "How long does it take to roll out?",
+        "answer": "It depends on the features and the state of your existing HR data. Starting with a small set of common requests and one department keeps the first rollout manageable."
+      }
+    ]
+  },
+  {
+    "slug": "clinic-opd-queue-token-system-india",
+    "title": "OPD Queue and Token Management System",
+    "excerpt": "Crowded waiting areas frustrate patients and staff. Here is how an OPD queue and token system works for clinics and hospitals, and what to plan before building one.",
+    "description": "How an OPD queue and token management system works for Indian clinics and hospitals: walk-ins, appointments, display screens, alerts and reports.",
+    "date": "2026-12-13",
+    "readTime": "6 min read",
+    "category": "Healthcare",
+    "service": "healthcare-software-development",
+    "image": "/blog-covers/clinic-opd-queue-token-system-india.jpg",
+    "keywords": [
+      "OPD queue management system",
+      "hospital token system",
+      "clinic queue software India",
+      "patient token display",
+      "healthcare software Hyderabad"
+    ],
+    "takeaways": [
+      "A queue and token system gives every patient a clear place in line and shows who is being seen now.",
+      "It should handle both booked appointments and walk-ins fairly, with rules everyone understands.",
+      "Display screens and phone alerts let patients wait more comfortably instead of crowding the doctor's door.",
+      "Front-desk staff need a fast, simple screen, because they use it all day under pressure.",
+      "Basic reports on waiting times and patient volumes help plan doctor schedules and staffing."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for clinic owners, hospital administrators and practice managers in Hyderabad and across India who deal with crowded outpatient waiting areas and want a calmer, more organised way to manage patient flow.",
+      "## What an OPD queue system does",
+      "When a patient arrives, the front desk registers them and issues a token, on paper or digitally. The system keeps an ordered list for each doctor or department. When the doctor is ready, the next token is called on a display screen and, if set up, through a message to the patient's phone. Everyone can see where they stand.",
+      "## Handling appointments and walk-ins",
+      "Most clinics see a mix of patients who booked ahead and patients who walked in. Decide clear rules before building anything, for example reserving slots for appointments and filling gaps with walk-ins, or interleaving them in a fixed pattern. The system should apply those rules consistently so patients see the process as fair.",
+      "## Key features",
+      "- Quick patient registration and token generation at the front desk.\n- Separate queues by doctor, department or service, such as consultation, lab or pharmacy.\n- Display screens in the waiting area showing current and upcoming tokens.\n- Optional SMS or app alerts when a patient's turn is near.\n- Easy handling of no-shows, priority patients and transfers between queues.\n- A doctor-side screen or button to call the next patient.",
+      "## Design for the front desk",
+      "Reception staff will use this system all day with patients waiting in front of them. Screens should be fast, with large buttons, minimal typing and clear status. Training should take minutes, not days, and the system should keep working smoothly at the busiest hour.",
+      "## Privacy in public displays",
+      "Waiting area screens are visible to everyone. Show token numbers, and avoid displaying full names or medical details. Keep patient information on staff screens only and limit access by role.",
+      "## Reports that help",
+      "- Average waiting time by doctor, department and time of day.\n- Number of patients seen per session.\n- No-show rates for booked appointments.\n- Peak hours, to plan doctor schedules and front-desk staffing.",
+      "## Common mistakes",
+      "- Building the software before agreeing on queue rules with doctors and staff.\n- Showing patient names on public screens.\n- Complex screens that slow down registration at peak times.\n- Not planning for what happens when the internet or power goes out.",
+      "## How Abhivorn helps",
+      "Abhivorn Technologies builds healthcare software for clinics, diagnostic centres and hospitals in Hyderabad and across India. We can design a queue and token system around your departments and rules, connect it with appointments and patient records, set up waiting area displays and alerts, and add reports for your management team. Share how your OPD runs today and we will suggest a practical starting point."
+    ],
+    "faqs": [
+      {
+        "question": "Can a queue system work with our existing appointment booking?",
+        "answer": "Usually yes. The queue system can pull booked appointments and place them alongside walk-ins, depending on how your current booking system stores and shares data."
+      },
+      {
+        "question": "Do patients need to install an app?",
+        "answer": "Not necessarily. Many systems work with a printed or SMS token and a waiting area display, with an app as an optional extra."
+      },
+      {
+        "question": "How do we handle emergencies or priority patients?",
+        "answer": "Staff can mark a patient as priority and move them ahead, with the action recorded so the queue stays transparent."
+      },
+      {
+        "question": "What if the internet goes down?",
+        "answer": "A well-planned system has a fallback, such as working on the local network or switching to manual tokens until the connection returns, so the clinic keeps running."
+      }
+    ]
+  },
+  {
     "slug": "website-backup-guide-small-business",
     "title": "Website Backup Guide for Small Businesses",
     "excerpt": "A hacked, broken or deleted website can take your enquiries offline. Here is a simple backup plan any small business can follow, and how to test it.",
