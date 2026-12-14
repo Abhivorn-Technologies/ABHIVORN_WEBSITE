@@ -22,6 +22,128 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "software-requirements-document-guide-india",
+    "title": "Writing a Software Requirements Document",
+    "excerpt": "A clear requirements document saves time, money and arguments on any custom software project. Here is what to put in it and how to write one without jargon.",
+    "description": "A plain guide to writing a software requirements document for custom software in India: goals, users, features, data, approvals and what to leave out.",
+    "date": "2026-12-14",
+    "readTime": "6 min read",
+    "category": "Custom Software",
+    "service": "custom-software-development",
+    "image": "/blog-covers/software-requirements-document-guide-india.jpg",
+    "keywords": [
+      "software requirements document",
+      "SRS document guide",
+      "custom software requirements",
+      "project scope document India",
+      "custom software development Hyderabad"
+    ],
+    "takeaways": [
+      "A requirements document explains what the software must do and for whom, before anyone starts building.",
+      "Start with the business problem and the people who will use the system, not with screens.",
+      "Write features as simple user stories with a clear way to check that each one works.",
+      "List what is out of scope so the first version stays focused and the estimate stays honest.",
+      "Treat the document as a living reference that both sides review and update as decisions change."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for founders, business owners and department heads in Hyderabad and across India who are planning custom software and want to explain their needs clearly to a development team, whether in-house or outside.",
+      "## What a requirements document is",
+      "A software requirements document is a written description of what a system must do, who will use it and what rules it must follow. It is not a technical design. It is the shared agreement that the business and the development team both point to when they plan, estimate, build and test.",
+      "## Why it matters",
+      "Most delays and cost overruns on custom software come from misunderstandings, not from coding. When requirements live only in meetings and chat messages, each person remembers them differently. A written document makes gaps visible early, when they are cheap to fix, and gives every estimate a clear basis.",
+      "## What to include",
+      "- The business goal: the problem the software solves and how you will know it worked.\n- Users and roles: who will use it, such as staff, managers, customers or admins, and what each can see and do.\n- Features as user stories: for example, a branch manager can approve a refund request up to a set limit.\n- Acceptance criteria: a simple way to check that each feature works as expected.\n- Data: what information the system stores, where it comes from and who owns it.\n- Integrations: other tools it must connect to, such as accounting, payment or messaging systems.\n- Rules and limits: approvals, permissions, audit needs and any compliance requirements.\n- Out of scope: what this version will not do.",
+      "## How to write it without jargon",
+      "Write in the language your team uses every day. Describe a real day in the life of each user and the steps they take now. Attach sample reports, forms and spreadsheets you already use, because they show the data and rules better than long descriptions. Where you are unsure, write the question down instead of guessing.",
+      "## Prioritise before you build",
+      "Mark each feature as must have, should have or later. The must-have list becomes the first version. This keeps the launch date realistic and lets real users shape the later features through feedback.",
+      "## Common mistakes to avoid",
+      "- Describing screens in detail before agreeing on the process behind them.\n- Leaving out the admin side, such as user management and reports.\n- Forgetting edge cases like cancellations, refunds or partial payments.\n- Treating the document as final and never updating it when decisions change.",
+      "## How Abhivorn helps",
+      "Abhivorn works with businesses to turn ideas and existing processes into clear requirements before development starts. We run discovery sessions with the people who will use the system, write up the scope in plain language and agree on priorities, so the estimate and the first release are grounded in what your business actually needs."
+    ],
+    "faqs": [
+      {
+        "question": "Do I need technical knowledge to write a requirements document?",
+        "answer": "No. The most useful requirements describe your business process, users and rules in everyday language. The development team adds the technical design on top of that."
+      },
+      {
+        "question": "How long should a requirements document be?",
+        "answer": "Long enough to cover every user role, feature and rule for the first version. For many business systems that is a few pages of clear points rather than a thick report."
+      },
+      {
+        "question": "Can the development company write it for us?",
+        "answer": "Yes, many teams run discovery sessions and draft the document with you. You still need to review it carefully, because you know the business rules best."
+      },
+      {
+        "question": "What happens if requirements change during the project?",
+        "answer": "Changes are normal. Update the document, agree on the impact on time and cost, and keep a short record of what changed and why."
+      }
+    ]
+  },
+  {
+    "slug": "ssl-https-website-security-guide",
+    "title": "SSL and HTTPS Guide for Business Websites",
+    "excerpt": "Browsers warn visitors away from sites without HTTPS. Here is what SSL does, how to set it up properly and the mistakes that still trigger warnings.",
+    "description": "What SSL and HTTPS mean for a business website, why browsers flag sites without them, how to set them up and how to fix mixed content and renewal issues.",
+    "date": "2026-12-14",
+    "readTime": "6 min read",
+    "category": "Web Development",
+    "service": "web-development",
+    "image": "/blog-covers/ssl-https-website-security-guide.jpg",
+    "keywords": [
+      "SSL certificate for website",
+      "HTTPS for business website",
+      "not secure warning fix",
+      "mixed content error",
+      "website development Hyderabad"
+    ],
+    "takeaways": [
+      "HTTPS encrypts the connection between a visitor and your website, protecting form data and logins.",
+      "Browsers label sites without HTTPS as not secure, which puts off visitors and enquiries.",
+      "Every version of your site should redirect to a single HTTPS address.",
+      "Mixed content, where pages load images or scripts over plain HTTP, can still trigger warnings.",
+      "Certificates expire, so renewal should be automatic and monitored."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for business owners and marketing teams in Hyderabad and across India who manage a company website and want to make sure visitors see it as safe and trustworthy.",
+      "## What SSL and HTTPS mean",
+      "An SSL certificate lets your website use HTTPS, which encrypts the data sent between a visitor's browser and your server. The padlock in the address bar shows that the connection is encrypted. Without it, anything typed into a contact or login form can be read by someone on the same network.",
+      "## Why it matters for a business",
+      "- Browsers show a not secure label on pages without HTTPS, especially pages with forms.\n- Visitors are less likely to submit an enquiry on a page that looks unsafe.\n- Search engines treat HTTPS as a signal of a trustworthy site.\n- Payment gateways and many third-party tools require HTTPS to work.",
+      "## How to set it up properly",
+      "- Get a certificate through your hosting provider or a trusted certificate authority. Many hosts provide one at no extra cost.\n- Install it for every address you use, including the version with and without www.\n- Redirect all HTTP traffic to HTTPS with a permanent redirect.\n- Pick one main address, such as https://www.yourdomain.com, and redirect the others to it.\n- Update internal links, sitemaps and analytics settings to use the HTTPS address.",
+      "## Fix mixed content",
+      "Mixed content happens when a secure page loads an image, script or font over plain HTTP. Browsers may block that file or show a warning. Check your pages with the browser's developer tools, then update the links to HTTPS or host the files yourself.",
+      "## Keep certificates renewed",
+      "Certificates have an expiry date. When one lapses, visitors see a full-page warning and most will leave. Use automatic renewal where your host supports it, and set a reminder or monitoring alert a few weeks before expiry as a backup.",
+      "## Go beyond the padlock",
+      "HTTPS protects data in transit, but it does not make a website secure on its own. Keep software and plugins updated, use strong admin passwords with two-factor sign-in, protect forms from spam and keep regular backups.",
+      "## How Abhivorn helps",
+      "Abhivorn builds and maintains business websites with HTTPS set up correctly from day one, including redirects, a single main address and checks for mixed content. For existing sites, we can review your setup, fix warnings and put renewal and monitoring in place."
+    ],
+    "faqs": [
+      {
+        "question": "Is a free SSL certificate good enough for a business website?",
+        "answer": "For most business websites, yes. Free and paid certificates provide the same encryption. Paid options mainly add extra validation details or support."
+      },
+      {
+        "question": "Why does my site still say not secure after installing SSL?",
+        "answer": "Usually the page loads some images or scripts over plain HTTP, or the site is not redirecting to HTTPS. Fixing those links and adding a redirect normally clears the warning."
+      },
+      {
+        "question": "Will moving to HTTPS affect my search rankings?",
+        "answer": "Done properly, with permanent redirects and updated sitemaps, the move should not hurt rankings, and HTTPS is a positive trust signal."
+      },
+      {
+        "question": "How often does an SSL certificate need renewing?",
+        "answer": "It depends on the certificate, but many are valid for a few months to a year. Automatic renewal avoids lapses."
+      }
+    ]
+  },
+  {
     "slug": "employee-self-service-portal-hrms-india",
     "title": "Employee Self-Service Portal Guide",
     "excerpt": "An employee self-service portal lets staff handle payslips, leave and profile updates themselves. Here is what to include and how to roll one out in India.",
