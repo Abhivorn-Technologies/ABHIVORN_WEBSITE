@@ -22,6 +22,128 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "remarketing-ads-guide-small-business-india",
+    "title": "Remarketing Ads Guide for Small Businesses",
+    "excerpt": "Most visitors leave a website without enquiring. Remarketing ads bring them back. Here is how to set them up on Google and Meta without wasting budget.",
+    "description": "How remarketing ads work on Google and Meta for small businesses in India: audiences to build, consent, ad messages, frequency and how to measure results.",
+    "date": "2026-12-15",
+    "readTime": "6 min read",
+    "category": "Digital Marketing",
+    "service": "web-development",
+    "image": "/blog-covers/remarketing-ads-guide-small-business-india.jpg",
+    "keywords": [
+      "remarketing ads",
+      "retargeting ads India",
+      "Google Ads remarketing",
+      "Meta retargeting",
+      "digital marketing Hyderabad"
+    ],
+    "takeaways": [
+      "Remarketing shows ads to people who already visited your website or engaged with your business.",
+      "Build separate audiences by intent, such as service page visitors and people who started but did not finish a form.",
+      "Your website needs working tracking tags and a clear consent banner before remarketing can run properly.",
+      "Change the message for returning visitors instead of repeating your first ad.",
+      "Cap how often people see your ads and measure enquiries, not just clicks."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for business owners and marketing teams in Hyderabad and across India who already get website visitors from search, social or ads, and want more of those visitors to come back and enquire.",
+      "## What remarketing is",
+      "Remarketing, also called retargeting, shows your ads to people who have already interacted with your business, such as visiting your website, watching a video or engaging with your social page. These people already know you, so a well-timed reminder can be more relevant than an ad to a stranger.",
+      "## What you need first",
+      "- Tracking tags from the ad platforms installed on your website, usually managed through a tag manager.\n- A consent banner that respects visitors' choices about tracking cookies.\n- Conversion tracking for the action you care about, such as a submitted enquiry form.\n- Enough website traffic for audiences to build, since very small lists may not be allowed to run.",
+      "## Audiences worth building",
+      "- Visitors to a specific service page, so the ad matches what they looked at.\n- People who opened your contact or quote page but did not submit.\n- Past enquirers, who can be excluded from some campaigns to avoid paying for people already in touch.\n- Social media engagers and video viewers, for platforms that support them.",
+      "## What to say in the ads",
+      "A returning visitor has already seen your first message. Give them a new reason to act: answer a common question, show a relevant example of your work, explain your process or invite them to a free consultation. Send the click to the page that matches the ad, not just the home page.",
+      "## Avoid annoying people",
+      "Set a frequency cap so the same person does not see your ad too many times, and limit how long people stay in an audience. Exclude people who have already converted. Remarketing should feel like a helpful reminder, not like being followed around the internet.",
+      "## How to measure it",
+      "Judge remarketing by enquiries and their quality, not by clicks or impressions alone. Compare cost per enquiry with your other campaigns and check whether the leads it brings are the kind your team can convert.",
+      "## How Abhivorn helps",
+      "Abhivorn sets up website tracking, consent and conversion measurement, then plans and runs remarketing campaigns on Google and Meta. We build audiences around your services, write messages for returning visitors and report on the enquiries the campaigns bring in."
+    ],
+    "faqs": [
+      {
+        "question": "Is remarketing allowed under privacy rules?",
+        "answer": "Remarketing relies on tracking, so your website should ask for consent and follow the ad platforms' policies. Sensitive categories, such as health conditions, have extra restrictions on targeting."
+      },
+      {
+        "question": "Can I run remarketing with low website traffic?",
+        "answer": "Platforms need a minimum audience size before ads can show, so very low traffic can limit it. Starting with broader audiences, such as all site visitors, can help."
+      },
+      {
+        "question": "Should remarketing replace my other ads?",
+        "answer": "No. Remarketing works on people you have already reached, so it depends on other channels like search, social and content to bring in new visitors."
+      },
+      {
+        "question": "How long should people stay in a remarketing audience?",
+        "answer": "It depends on how long your customers usually take to decide. A shorter window suits quick decisions, while longer projects can justify a longer window."
+      }
+    ]
+  },
+  {
+    "slug": "emr-software-for-clinics-india-guide",
+    "title": "EMR Software for Clinics in India",
+    "excerpt": "Paper files slow clinics down and get lost. An electronic medical records system keeps patient history, prescriptions and reports in one place. Here is what to look for.",
+    "description": "What electronic medical records software should do for clinics in India: patient history, prescriptions, lab reports, access control, backups and rollout tips.",
+    "date": "2026-12-15",
+    "readTime": "6 min read",
+    "category": "Healthcare",
+    "service": "healthcare-software-development",
+    "image": "/blog-covers/emr-software-for-clinics-india-guide.jpg",
+    "keywords": [
+      "EMR software for clinics",
+      "electronic medical records India",
+      "clinic EMR system",
+      "digital prescription software",
+      "healthcare software development Hyderabad"
+    ],
+    "takeaways": [
+      "An EMR system keeps each patient's history, prescriptions and reports in one digital record.",
+      "Doctors need fast data entry during consultations, so templates and shortcuts matter.",
+      "Access control and audit logs are essential because medical records are sensitive personal data.",
+      "Connecting the EMR with appointments, billing and lab reports removes repeated data entry.",
+      "Roll it out in stages and plan how to handle older paper records."
+    ],
+    "content": [
+      "## Who this is for",
+      "This guide is for doctors, clinic owners and practice managers in Hyderabad and across India who still rely on paper files or scattered spreadsheets and want a clear picture of what an electronic medical records system should do.",
+      "## What an EMR system is",
+      "Electronic medical records software stores a patient's clinical information digitally: visits, symptoms, diagnoses, prescriptions, allergies, lab reports and follow-ups. Instead of searching for a paper file, the doctor sees the full history on screen when the patient walks in.",
+      "## Core features to look for",
+      "- Patient profiles with medical history, allergies and ongoing conditions.\n- Visit notes with templates for common complaints in your specialty.\n- Digital prescriptions that can be printed or shared with the patient.\n- Lab and imaging reports attached to the patient's record.\n- Follow-up reminders and a visit timeline.\n- Search across patients by name, ID or contact details.",
+      "## Speed during consultations",
+      "If the system slows doctors down, it will not be used. Look for quick templates, favourite medicines, repeat prescriptions and keyboard-friendly entry. A tablet-friendly layout helps doctors who prefer not to sit behind a computer.",
+      "## Privacy and security",
+      "Medical records are sensitive personal data. The system should give each role only the access it needs, keep a log of who viewed or changed a record, encrypt data and take regular backups. Patients should be able to get copies of their own records when they ask.",
+      "## Connect it with the rest of the clinic",
+      "An EMR works best when it links with appointment booking, billing and lab or pharmacy systems. Then the front desk registers a patient once, the doctor sees the appointment and notes, and billing picks up the services provided without anyone typing the same details again. Clinics should also check how the system fits with national digital health initiatives they plan to participate in.",
+      "## Rolling it out",
+      "Start with new patients and one or two doctors, then expand. Decide whether to scan older paper records or add key history gradually as patients return. Train front desk staff and doctors separately, since they use different parts of the system.",
+      "## How Abhivorn helps",
+      "Abhivorn builds healthcare software for clinics, labs and hospitals, including EMR systems designed around how your doctors actually work. We focus on fast data entry, role-based access, secure storage and connections with appointments, billing and reports."
+    ],
+    "faqs": [
+      {
+        "question": "Is EMR software only for large hospitals?",
+        "answer": "No. Single-doctor clinics and small practices benefit too, especially from quick access to patient history and digital prescriptions."
+      },
+      {
+        "question": "Can patients get their records from the system?",
+        "answer": "Yes, a good system lets the clinic share prescriptions and reports with patients in print or digital form, with the right privacy controls."
+      },
+      {
+        "question": "What happens to our old paper files?",
+        "answer": "Clinics usually either scan important records into the system or add key history when each patient returns. The right approach depends on how many records you have and how often they are needed."
+      },
+      {
+        "question": "Will doctors need a lot of training?",
+        "answer": "A system built around their workflow needs little training. Templates, shortcuts and a clear layout make the change easier for busy doctors."
+      }
+    ]
+  },
+  {
     "slug": "software-requirements-document-guide-india",
     "title": "Writing a Software Requirements Document",
     "excerpt": "A clear requirements document saves time, money and arguments on any custom software project. Here is what to put in it and how to write one without jargon.",
