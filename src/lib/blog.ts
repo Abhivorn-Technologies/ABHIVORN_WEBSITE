@@ -22,6 +22,112 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "offline-first-mobile-apps-business-guide",
+    "title": "Offline-First Mobile Apps: A Business Guide",
+    "excerpt": "When your field staff, delivery riders or customers lose signal, an offline-first app keeps working and syncs later. Here is when you need one and what it involves.",
+    "description": "What an offline-first mobile app is, when your business needs one, how data sync and conflicts work, and what to plan before building it in India.",
+    "date": "2026-12-16",
+    "readTime": "6 min read",
+    "category": "Mobile Apps",
+    "service": "mobile-app-development",
+    "image": "/blog-covers/offline-first-mobile-apps-business-guide.jpg",
+    "keywords": [
+      "offline-first mobile app",
+      "offline mobile app development India",
+      "app data sync",
+      "field staff app offline",
+      "mobile app development Hyderabad"
+    ],
+    "takeaways": [
+      "An offline-first app saves work on the phone first and syncs with the server when a connection returns.",
+      "It matters most for field sales, delivery, inspections, rural reach and anyone working in basements, warehouses or on the move.",
+      "The hard part is not storing data offline but deciding what happens when two people change the same record.",
+      "Plan which screens must work offline, how much data the phone keeps, and how users see sync status.",
+      "Offline support costs more to build and test, so add it where lost signal actually stops work."
+    ],
+    "content": [
+      "## Who this is for\nBusiness owners and managers whose staff or customers use a mobile app in places with weak or no internet: field sales teams, delivery riders, service technicians, surveyors, inspectors, and businesses serving smaller towns and villages.",
+      "## What offline-first means\nMost apps ask the server for everything and show an error when the network drops. An offline-first app works the other way round. It saves data on the phone first, lets the user carry on, and sends the changes to the server in the background when a connection is available.\n\nThe user should be able to open the app, see the data they need, fill a form, take a photo or mark a task done without waiting for a signal.",
+      "## When your business needs it\nAsk one question: does a dropped connection stop someone from doing their job? If yes, offline support is worth considering. Common cases:\n- Field sales staff taking orders in shops with poor signal\n- Delivery riders marking deliveries and collecting proof\n- Technicians filling service reports at customer sites\n- Inspectors and surveyors recording data on location\n- Warehouse and basement staff scanning stock\n- Apps for customers in areas with patchy mobile data\n\nIf your users are always on office Wi-Fi, a normal online app with good error messages is usually enough.",
+      "## How data sync works\nAn offline-first app keeps a local copy of the data each user needs. Every change is stored on the phone and queued. When the app detects a connection, it sends queued changes to the server and pulls down anything new.\n\nGood sync is quiet. Users should not have to press a button or worry about it, but they should be able to see what has not been sent yet.",
+      "## The real challenge: conflicts\nProblems start when two people edit the same record while offline. For example, an office user updates a customer address while a field rep, offline, edits the same customer. When both sync, which version wins?\n\nCommon approaches:\n- Last change wins, which is simple but can silently lose data\n- Field-level merging, where different fields changed by different people are both kept\n- Flagging conflicts for a person to review\n- Making some records editable only by one role, so conflicts cannot happen\n\nThe right choice depends on your data. Orders, payments and stock usually need stricter rules than notes or photos.",
+      "## What to plan before building\nWrite these down before development starts:\n- Which screens and actions must work offline, and which can stay online-only\n- How much data each user keeps on the phone, such as only their own customers or this week's tasks\n- How photos and files are queued and uploaded on slow networks\n- How users see sync status, such as a pending count or a last synced time\n- What happens when a user logs out or changes phones with unsent data\n- How sensitive data stored on the phone is protected if the device is lost",
+      "## Costs and trade-offs\nOffline support adds work in design, development and especially testing, because every feature must be tried with the network on, off and switching midway. Keep offline mode to the parts of the app where it removes a real blocker, and leave reports, settings and admin screens online-only.",
+      "## How Abhivorn helps\nAbhivorn builds mobile apps for field teams and businesses in Hyderabad and across India. We help you decide which parts of your app truly need to work offline, design sync and conflict rules around your data, and test the app on real weak-network conditions before launch. Share how your team works and we will suggest a practical scope."
+    ],
+    "faqs": [
+      {
+        "question": "What is an offline-first mobile app?",
+        "answer": "It is an app that saves data on the phone first and syncs with the server later, so users can keep working without internet."
+      },
+      {
+        "question": "Can any app be made to work offline?",
+        "answer": "Most apps can support offline use for selected screens. Features that need live data, such as online payments or live tracking, still need a connection."
+      },
+      {
+        "question": "What happens if two people edit the same record offline?",
+        "answer": "The app needs a conflict rule decided in advance, such as merging different fields, letting one role own the record, or flagging the conflict for review."
+      },
+      {
+        "question": "Does offline support make an app more expensive?",
+        "answer": "Yes, it adds design, development and testing effort. Limiting it to the screens where lost signal stops work keeps the cost reasonable."
+      }
+    ]
+  },
+  {
+    "slug": "online-review-management-guide-small-business",
+    "title": "Managing Online Reviews for Your Business",
+    "excerpt": "Customers read reviews before they call you. Here is a simple, honest way to ask for reviews, reply to them and handle negative feedback.",
+    "description": "A practical guide to getting more genuine reviews, replying to good and bad ones, and handling fake reviews on Google and other platforms in India.",
+    "date": "2026-12-16",
+    "readTime": "6 min read",
+    "category": "Digital Marketing",
+    "service": "web-development",
+    "image": "/blog-covers/online-review-management-guide-small-business.jpg",
+    "keywords": [
+      "online review management",
+      "Google reviews for business",
+      "reply to negative reviews",
+      "reputation management India",
+      "local business reviews Hyderabad"
+    ],
+    "takeaways": [
+      "Reviews influence whether people contact you, so treat them as part of marketing, not an afterthought.",
+      "The simplest way to get more reviews is to ask happy customers at the right moment with a direct link.",
+      "Reply to every review, briefly and politely, including the negative ones.",
+      "Never buy reviews, write your own, or offer rewards only for positive ratings; platforms can remove them and penalise you.",
+      "Use review feedback to fix real problems, then mention the fix in your reply."
+    ],
+    "content": [
+      "## Who this is for\nOwners and marketing staff of local businesses such as clinics, restaurants, salons, coaching centres, service companies and shops who want more genuine reviews and a calm way to handle bad ones.",
+      "## Why reviews matter\nBefore calling or visiting, many people check your Google Business Profile, ratings on listing sites, and what others say. A steady stream of recent, genuine reviews with thoughtful replies builds trust. A profile with old reviews, unanswered complaints or no reviews at all makes people hesitate.",
+      "## Where reviews live\nFocus first on where your customers actually look:\n- Google Business Profile, which shows on Search and Maps\n- Industry or listing platforms relevant to your sector\n- Facebook and other social pages if customers use them\n- Testimonials on your own website, used only with the customer's permission\n\nYou do not need to be everywhere. One or two well-kept profiles beat many neglected ones.",
+      "## How to get more genuine reviews\nMost happy customers do not leave a review simply because nobody asked. Make it easy:\n- Ask at the right moment, such as after a successful delivery, treatment or project handover\n- Send a direct review link by SMS or email so they land straight on the review form\n- Put a QR code at the counter or on invoices\n- Ask every customer, not just the ones you expect to be positive\n- Keep the request short and polite, with no pressure\n\nAvoid offering discounts or gifts only in exchange for good ratings. Many platforms do not allow incentivised reviews.",
+      "## How to reply to reviews\nReplies are read by future customers as much as by the reviewer. Keep them short and human:\n- Thank the person by name and mention something specific\n- For positive reviews, a sentence or two is enough\n- For negative reviews, apologise for the experience, avoid arguing, and offer to fix it offline with a contact email\n- Never share private details such as medical or billing information in a public reply\n- Reply within a few days so it is clear someone is listening",
+      "## Handling negative and fake reviews\nA negative review is not the end. A calm, helpful reply often reassures readers more than a perfect score. If the problem was real, fix it and say so.\n\nIf a review looks fake, such as from someone who was never a customer or containing abusive content, use the platform's report option and explain why it breaks their policy. Do not post angry replies or accuse the person publicly. Never write fake positive reviews to bury it; platforms detect patterns and can remove reviews or restrict your profile.",
+      "## Turn reviews into improvements\nRead reviews monthly and note repeated themes, such as waiting time, communication or pricing clarity. These are free customer research. Share them with your team, fix what you can, and track whether later reviews improve.",
+      "## How Abhivorn helps\nAbhivorn helps businesses in Hyderabad and across India with websites and digital marketing. We can set up review request links and QR codes, add review collection steps to your booking or billing system, and show permitted testimonials on your website with proper structured data. Tell us how customers reach you and we will suggest a simple review workflow."
+    ],
+    "faqs": [
+      {
+        "question": "How can I get more Google reviews?",
+        "answer": "Ask satisfied customers right after a good experience and send them a direct review link by SMS, email or a QR code."
+      },
+      {
+        "question": "Should I reply to every review?",
+        "answer": "Yes. Short, polite replies to both positive and negative reviews show future customers that you listen."
+      },
+      {
+        "question": "Can I delete a negative Google review?",
+        "answer": "You cannot delete it yourself. You can report it if it breaks Google's policies, and reply calmly to show how you handled the issue."
+      },
+      {
+        "question": "Is it okay to offer a discount for a review?",
+        "answer": "Offering rewards for reviews, especially only for positive ones, goes against many platforms' rules. Ask honestly instead."
+      }
+    ]
+  },
+  {
     "slug": "remarketing-ads-guide-small-business-india",
     "title": "Remarketing Ads Guide for Small Businesses",
     "excerpt": "Most visitors leave a website without enquiring. Remarketing ads bring them back. Here is how to set them up on Google and Meta without wasting budget.",
