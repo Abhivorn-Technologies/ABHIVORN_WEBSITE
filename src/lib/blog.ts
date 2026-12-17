@@ -22,6 +22,112 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "mobile-app-analytics-what-to-track",
+    "title": "Mobile App Analytics: What to Track and Why",
+    "excerpt": "Downloads alone do not tell you if your app works for the business. Here is what to measure in a mobile app, how to set it up, and how to act on it.",
+    "description": "Which mobile app metrics matter for a business, how to plan event tracking before launch, and how to use the data to improve retention and sales in India.",
+    "date": "2026-12-17",
+    "readTime": "6 min read",
+    "category": "Mobile Apps",
+    "service": "mobile-app-development",
+    "image": "/blog-covers/mobile-app-analytics-what-to-track.jpg",
+    "keywords": [
+      "mobile app analytics",
+      "app metrics to track",
+      "app retention tracking",
+      "app event tracking plan",
+      "mobile app development Hyderabad"
+    ],
+    "takeaways": [
+      "Downloads show interest; retention and completed actions show whether the app is useful.",
+      "Write an event tracking plan before development so the right data exists from launch day.",
+      "Track the few journeys that matter to your business, such as sign-up, booking or checkout.",
+      "Funnels show where users drop off, which tells you what to fix first.",
+      "Respect privacy: collect only what you need, explain it, and keep personal data out of analytics events."
+    ],
+    "content": [
+      "## Who this is for\nBusiness owners and product managers who have launched a mobile app, or are about to, and want to know whether it is working and what to improve next.",
+      "## Why downloads are not enough\nA download only means someone was curious. It does not tell you whether they signed up, came back, placed an order or uninstalled the next day. App analytics answers those questions so decisions are based on behaviour rather than guesses.",
+      "## The metrics that matter\nStart with a short list:\n- Active users per day, week and month, to see real usage\n- Retention, the share of new users who return after a day, a week and a month\n- Conversion on your key action, such as booking, order or form submission\n- Funnel drop-off between steps of that key journey\n- Session length and frequency, read alongside the purpose of your app\n- Crashes and slow screens, which quietly push users away\n- Uninstalls, where the store data makes them available\n\nPick the two or three that best reflect business value and review them every week.",
+      "## Plan events before you build\nAnalytics works best when it is designed with the app, not added later. Write a simple tracking plan listing:\n- Each important action, such as sign_up_completed or order_placed\n- The details to send with it, such as plan type or product category\n- Which screen or button triggers it\n- Who owns the report that uses it\n\nKeep names consistent. Messy or duplicate event names make reports hard to trust.",
+      "## Use funnels to find problems\nA funnel lists the steps of a journey, for example open app, view product, add to cart, checkout, payment success. Seeing how many users reach each step shows exactly where people give up. A big drop at one step usually points to a confusing screen, a slow load, a forced sign-up or a payment issue.",
+      "## Connect app data to marketing\nIf you run ads for app installs or in-app actions, link your analytics to your ad accounts so you can see which campaigns bring users who stay and convert, not just users who install. This helps move budget to channels that bring quality users.",
+      "## Privacy and consent\nCollect only the data you need and say so clearly in your privacy policy. Do not put names, phone numbers, emails or health details into analytics events. Follow the app stores' data disclosure rules and India's data protection requirements, and give users a way to opt out where required.",
+      "## How Abhivorn helps\nAbhivorn builds mobile apps for businesses in Hyderabad and across India. We help you define the metrics that matter, write an event tracking plan before development, set up dashboards and crash reporting, and review the numbers with you after launch so each update fixes a real problem."
+    ],
+    "faqs": [
+      {
+        "question": "What is the most important metric for a mobile app?",
+        "answer": "For most business apps it is retention together with completion of the key action, such as bookings or orders, rather than downloads."
+      },
+      {
+        "question": "When should I set up app analytics?",
+        "answer": "Before development starts. A tracking plan written early means useful data is available from launch day."
+      },
+      {
+        "question": "What is an event in app analytics?",
+        "answer": "An event is a recorded user action, such as completing sign-up or placing an order, with details that help you analyse it."
+      },
+      {
+        "question": "Can I track app users without collecting personal data?",
+        "answer": "Yes. Analytics can use anonymous identifiers and event details while keeping names, phone numbers and emails out of reports."
+      }
+    ]
+  },
+  {
+    "slug": "timesheet-software-guide-india",
+    "title": "Timesheet Software for Indian Businesses",
+    "excerpt": "If you bill clients by the hour or need to know where your team's time goes, timesheet software replaces spreadsheets. Here is what to look for.",
+    "description": "What timesheet software does, which features matter for project billing and payroll, and how to roll it out to your team in India without pushback.",
+    "date": "2026-12-17",
+    "readTime": "6 min read",
+    "category": "HRMS",
+    "service": "hrms-software-development",
+    "image": "/blog-covers/timesheet-software-guide-india.jpg",
+    "keywords": [
+      "timesheet software India",
+      "employee time tracking software",
+      "project timesheet billing",
+      "timesheet HRMS integration",
+      "HRMS software Hyderabad"
+    ],
+    "takeaways": [
+      "Timesheet software records who worked on what and for how long, replacing scattered spreadsheets.",
+      "It matters most for agencies, consultants, IT services and any team that bills clients by time.",
+      "Look for project and task codes, approvals, billable versus non-billable hours and reports.",
+      "Connecting timesheets to attendance, leave and payroll avoids entering the same data twice.",
+      "Explain the purpose to your team and keep entry quick, or timesheets become a chore people skip."
+    ],
+    "content": [
+      "## Who this is for\nOwners and managers of agencies, consultancies, IT service firms, design studios, CA firms and other teams that bill clients by time or need to know how much effort projects really take.",
+      "## What timesheet software does\nTimesheet software lets employees record the hours they spend on each client, project or task. Managers approve the entries, and the system turns them into reports for billing, project costing and payroll. It replaces spreadsheets that are filled late, emailed around and hard to total.",
+      "## Who needs it\nYou probably need it if:\n- You invoice clients by hours worked\n- You run fixed-price projects and want to know if they are profitable\n- You need to see who is overloaded and who has capacity\n- Clients ask for proof of effort\n- Payroll depends on hours, overtime or shift work\n\nIf none of these apply, simple attendance tracking may be enough.",
+      "## Features that matter\nFocus on what your team will actually use:\n- Clients, projects and task codes so time is logged against the right work\n- Daily or weekly entry, with a timer option for those who prefer it\n- Billable and non-billable hours kept separate\n- Manager approval with comments and resubmission\n- Reminders for missing timesheets\n- Reports by client, project, person and period\n- Export to invoicing or accounting\n- Mobile entry for staff who work on site",
+      "## Connect it with HR and payroll\nTimesheets work best when they are not a separate island. Linking them with attendance, leave and payroll means approved leave shows automatically, overtime flows into salary, and nobody enters the same hours twice. For project firms, linking to invoicing turns approved billable hours into invoice lines.",
+      "## Rolling it out without pushback\nPeople resist timesheets when they feel like surveillance or take too long. To avoid this:\n- Explain why you need the data, such as fair workload and accurate billing\n- Keep the project and task list short and relevant\n- Make daily entry take a minute or two\n- Share useful reports back with the team\n- Start with one department, fix issues, then expand",
+      "## Off-the-shelf or custom\nReady-made tools suit standard workflows. A custom or HRMS-integrated system makes sense when you have specific approval chains, client-specific billing rules, or need timesheets tied closely to your own payroll and project systems.",
+      "## How Abhivorn helps\nAbhivorn builds HRMS and custom business software for companies in Hyderabad and across India. We can build timesheet modules with project codes, approvals and billing reports, and connect them with your attendance, leave and payroll so your team logs time once and every report stays in sync."
+    ],
+    "faqs": [
+      {
+        "question": "What is timesheet software?",
+        "answer": "It is software where employees record hours spent on clients, projects or tasks, which managers approve for billing, costing and payroll."
+      },
+      {
+        "question": "Is timesheet software the same as attendance software?",
+        "answer": "No. Attendance records when someone is at work; timesheets record what they worked on and for how long."
+      },
+      {
+        "question": "Can timesheets be linked to payroll?",
+        "answer": "Yes. When connected, approved hours, overtime and leave can flow into payroll without re-entering data."
+      },
+      {
+        "question": "How do I get employees to fill timesheets on time?",
+        "answer": "Keep entry quick, explain the purpose, send automatic reminders and share useful reports back with the team."
+      }
+    ]
+  },
+  {
     "slug": "offline-first-mobile-apps-business-guide",
     "title": "Offline-First Mobile Apps: A Business Guide",
     "excerpt": "When your field staff, delivery riders or customers lose signal, an offline-first app keeps working and syncs later. Here is when you need one and what it involves.",
