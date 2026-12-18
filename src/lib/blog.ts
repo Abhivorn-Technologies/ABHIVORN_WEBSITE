@@ -22,6 +22,113 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "social-media-marketing-small-business-india",
+    "title": "Social Media Marketing for Small Businesses",
+    "excerpt": "Posting every day without a plan rarely brings customers. Here is a simple, sustainable way for small businesses to use social media to get enquiries.",
+    "description": "A practical social media plan for small businesses in India: choosing platforms, what to post, how often, and how to turn followers into enquiries.",
+    "date": "2026-12-18",
+    "readTime": "6 min read",
+    "category": "Digital Marketing",
+    "service": "web-development",
+    "image": "/blog-covers/social-media-marketing-small-business-india.jpg",
+    "keywords": [
+      "social media marketing small business",
+      "Instagram marketing India",
+      "social media plan for business",
+      "organic social media marketing",
+      "digital marketing Hyderabad"
+    ],
+    "takeaways": [
+      "Pick one or two platforms where your customers already spend time instead of trying to be everywhere.",
+      "Plan content around customer questions, proof of work and clear offers, not only festival greetings.",
+      "Consistency matters more than volume; a realistic schedule you can keep beats daily posting that stops.",
+      "Every profile and post should make the next step obvious, such as visiting your website or sending an enquiry.",
+      "Track enquiries, not just likes, to see whether social media is working for the business."
+    ],
+    "content": [
+      "## Who this is for\nOwners and small marketing teams of local businesses, service companies, clinics, shops and startups who want social media to bring real enquiries, not just followers.",
+      "## Start with the goal\nDecide what you want from social media before posting. Common goals are enquiries, store visits, bookings, brand trust before a sales call, or hiring. Your goal decides which platform, which content and which numbers to watch.",
+      "## Choose the right platforms\nYou do not need every app. Choose based on your customers:\n- Instagram for visual products, food, fashion, salons, interiors and local services\n- Facebook for local communities and older audiences\n- LinkedIn for B2B services, software and hiring\n- YouTube for tutorials, demos and longer explanations\n\nOne or two well-run profiles are better than five neglected ones.",
+      "## What to post\nUse a simple mix so your feed is useful and not just promotional:\n- Answers to questions customers often ask\n- Work samples, before and after, or behind the scenes\n- Short how-to tips related to your service\n- Genuine customer feedback, shared only with permission\n- Clear offers or announcements, with a call to action\n- Team and culture posts that build trust\n\nAvoid filling the feed only with greetings and stock images. They rarely lead to enquiries.",
+      "## How often to post\nPick a schedule you can keep, such as two or three posts a week plus a few stories. Batch-create content once a week and schedule it. Consistency over months matters more than a burst of daily posts that stops after two weeks.",
+      "## Turn followers into enquiries\nMake the next step easy:\n- A clear bio saying what you do and where\n- A link to your website or a dedicated landing page\n- An enquiry form that is quick to fill\n- Prompt replies to comments and direct messages\n- Saved replies for common questions\n\nSocial media works best when it sends people to a website that answers their questions and captures the enquiry.",
+      "## Organic and paid together\nOrganic posts build trust with people who already follow you. Paid ads reach new people. Many businesses use both: organic content for credibility, and small, targeted ad budgets to promote the best-performing posts or offers.",
+      "## Measure what matters\nLikes and followers are easy to see but do not pay bills. Track profile visits, website clicks, messages and enquiries each month. Note which posts led to enquiries and make more of that kind.",
+      "## How Abhivorn helps\nAbhivorn helps businesses in Hyderabad and across India with websites and digital marketing. We can build landing pages for your social traffic, set up enquiry tracking so you know which platform brings leads, and help you plan content around your services and customer questions."
+    ],
+    "faqs": [
+      {
+        "question": "Which social media platform is best for a small business?",
+        "answer": "The one your customers use most. Instagram suits visual and local businesses, LinkedIn suits B2B, and Facebook still works well for local communities."
+      },
+      {
+        "question": "How often should a small business post on social media?",
+        "answer": "A realistic schedule such as two or three posts a week is enough if you keep it up consistently."
+      },
+      {
+        "question": "Do I need a website if I am active on social media?",
+        "answer": "A website helps a lot. It answers detailed questions, builds trust and captures enquiries in a way social profiles alone cannot."
+      },
+      {
+        "question": "How do I know if social media marketing is working?",
+        "answer": "Track website clicks, messages and enquiries from each platform, not just likes and followers."
+      }
+    ]
+  },
+  {
+    "slug": "ai-agents-business-workflow-automation-india",
+    "title": "AI Agents for Business: A Practical Guide",
+    "excerpt": "AI agents can do multi-step work such as reading requests, looking up data and drafting replies. Here is where they help, where they do not, and how to start safely.",
+    "description": "What AI agents are, which business workflows they suit, how they differ from chatbots, and how to pilot one safely with human review in India.",
+    "date": "2026-12-18",
+    "readTime": "6 min read",
+    "category": "AI",
+    "service": "ai-development",
+    "image": "/blog-covers/ai-agents-business-workflow-automation-india.jpg",
+    "keywords": [
+      "AI agents for business",
+      "AI workflow automation India",
+      "AI agent development",
+      "business process automation AI",
+      "AI development Hyderabad"
+    ],
+    "takeaways": [
+      "An AI agent completes multi-step tasks by reading inputs, using your tools and data, and producing an output.",
+      "Good first uses are repetitive, rule-guided tasks with clear inputs, such as triaging requests or preparing drafts.",
+      "Agents should work with limited permissions and human approval for anything important or irreversible.",
+      "Start with one narrow workflow, measure time saved and error rate, then expand.",
+      "Clean data and well-defined processes matter more than the AI model you pick."
+    ],
+    "content": [
+      "## Who this is for\nBusiness owners and operations managers who hear about AI agents and want to know, plainly, what they can do for their business and how to try one without risk.",
+      "## What an AI agent is\nAn AI agent is software that uses a language model to carry out a task in several steps. It can read an email or form, look up information in your systems, decide the next step based on rules you set, and prepare an output such as a reply, a ticket or a report. A chatbot mainly answers questions; an agent takes actions within the limits you give it.",
+      "## Where agents help\nGood candidates are tasks that are repetitive, follow clear rules and eat up staff time:\n- Sorting incoming enquiries and routing them to the right team\n- Drafting replies to common customer questions for staff to approve\n- Extracting details from invoices, orders or forms into your system\n- Preparing daily or weekly summaries from several data sources\n- Following up on pending tasks or missing documents\n- Checking records for errors or missing fields",
+      "## Where they do not fit yet\nAvoid handing agents tasks where a mistake is costly and hard to reverse, such as payments, legal commitments or medical decisions, without a person approving each step. Tasks that depend on judgement, relationships or unclear rules are also better left with people, with the agent only assisting.",
+      "## Keep a human in the loop\nSafe agents are designed with limits:\n- Access only to the data and tools the task needs\n- Read-only access first, write access only where proven\n- Human approval before sending messages or changing records\n- Logs of every action so you can review what happened\n- A simple way to stop the agent if something looks wrong",
+      "## How to start\nPick one narrow workflow with a clear before-and-after measure, such as time to respond to an enquiry. Map the steps as they happen today, including exceptions. Build a pilot that drafts or suggests rather than acts. Run it alongside your team, compare results, fix gaps, and only then give it more responsibility.",
+      "## Data and process come first\nAn agent is only as good as the information and rules it works with. If your data is scattered or your process is different every time, fix that first. Often, simply documenting the process reveals quick wins even before AI is added.",
+      "## How Abhivorn helps\nAbhivorn builds AI solutions and custom software for businesses in Hyderabad and across India. We help you choose a sensible first workflow, connect an agent safely to your existing systems, add approval steps and logs, and measure whether it actually saves time before rolling it out further."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between an AI agent and a chatbot?",
+        "answer": "A chatbot mainly answers questions. An AI agent can carry out multi-step tasks, such as looking up data and preparing a reply or record, within limits you set."
+      },
+      {
+        "question": "Are AI agents safe to use in business?",
+        "answer": "They can be when designed with limited access, human approval for important actions, and logs of everything they do."
+      },
+      {
+        "question": "What is a good first task for an AI agent?",
+        "answer": "A repetitive, rule-based task with clear inputs, such as sorting enquiries or drafting standard replies for staff to approve."
+      },
+      {
+        "question": "Do AI agents replace employees?",
+        "answer": "In most businesses they take over repetitive steps so staff can spend more time on work that needs judgement and customer contact."
+      }
+    ]
+  },
+  {
     "slug": "mobile-app-analytics-what-to-track",
     "title": "Mobile App Analytics: What to Track and Why",
     "excerpt": "Downloads alone do not tell you if your app works for the business. Here is what to measure in a mobile app, how to set it up, and how to act on it.",
