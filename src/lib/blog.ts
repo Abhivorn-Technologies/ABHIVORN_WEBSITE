@@ -22,6 +22,112 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "okr-goal-tracking-software-guide",
+    "title": "OKR and Goal Tracking Software for Teams",
+    "excerpt": "Goals written in a slide deck are easy to forget. Here is how goal tracking software keeps teams aligned, what features matter, and how to roll it out.",
+    "description": "How OKR and goal tracking software helps Indian companies align teams, track progress and link goals to reviews, plus key features and rollout tips.",
+    "date": "2026-12-19",
+    "readTime": "6 min read",
+    "category": "HRMS",
+    "service": "hrms-software-development",
+    "image": "/blog-covers/okr-goal-tracking-software-guide.jpg",
+    "keywords": [
+      "OKR software India",
+      "goal tracking software",
+      "employee goal management",
+      "OKR tool for teams",
+      "HRMS software Hyderabad"
+    ],
+    "takeaways": [
+      "Goal tracking software turns yearly plans into visible, measurable goals that teams check every week.",
+      "OKRs pair an objective with a few measurable key results so progress is clear, not a matter of opinion.",
+      "Useful features include goal cascading, progress check-ins, reminders, dashboards and links to performance reviews.",
+      "Start with a small number of goals per team and a simple weekly or fortnightly check-in habit.",
+      "Goal data works best when it connects to your HRMS, so reviews use real progress instead of memory."
+    ],
+    "content": [
+      "## Who this is for\nFounders, HR teams and managers at growing companies who set targets every quarter or year but struggle to keep everyone focused on them once work gets busy.",
+      "## What goal tracking software does\nIt gives every company, team and person a clear list of goals, shows who owns each one, and records progress over time. Instead of targets living in a spreadsheet or a presentation, everyone can see what matters this quarter and how far along it is.",
+      "## A quick look at OKRs\nOKR stands for Objectives and Key Results. An objective is a clear direction, such as improving customer onboarding. Key results are two to four measurable outcomes that show whether you got there, such as reducing setup time or increasing completed onboardings. Some companies use OKRs, others use simple KPIs or targets. Good software supports either.",
+      "## Features that matter\n- Company, team and individual goals that link to each other\n- Clear owners and due dates for every goal\n- Progress updates as numbers, percentages or milestones\n- Regular check-ins with short comments\n- Reminders when updates are due\n- Dashboards for leaders and managers\n- Links to performance appraisal so reviews use real progress\n- Access controls so sensitive goals stay private",
+      "## Common mistakes to avoid\n- Setting too many goals, so nothing gets real focus\n- Writing tasks instead of outcomes\n- Setting goals once and never checking them\n- Using goals only to judge people, which discourages honest updates\n- Choosing a tool so complex that nobody updates it",
+      "## How to roll it out\nStart with leadership goals for one quarter, then let each team set a few goals that support them. Agree on a short check-in rhythm, such as every week or two. Review what worked at the end of the quarter and adjust before expanding to individual goals.",
+      "## Off-the-shelf or custom\nReady-made tools work for many teams. A custom module makes sense when you want goals inside your existing HRMS, need your own review process, or want goal progress connected to data from sales, support or operations systems.",
+      "## How Abhivorn helps\nAbhivorn builds HRMS and custom software for companies in Hyderabad and across India. We can add goal tracking and check-ins to your HR system, connect it to performance reviews, and build dashboards that pull progress from the tools your teams already use."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between OKRs and KPIs?",
+        "answer": "KPIs are ongoing health metrics you watch all the time. OKRs are time-bound goals for change, each measured by a few key results."
+      },
+      {
+        "question": "How many goals should a team have?",
+        "answer": "Usually three to five per quarter. Fewer goals make it easier to focus and actually move them."
+      },
+      {
+        "question": "Should goals be linked to performance reviews?",
+        "answer": "They can inform reviews, but many companies avoid tying them directly to pay so people set honest, ambitious goals."
+      },
+      {
+        "question": "Can goal tracking be added to our existing HRMS?",
+        "answer": "Yes. A goal module can be built into an existing HR system so employees use one place for leave, attendance, goals and reviews."
+      }
+    ]
+  },
+  {
+    "slug": "ecommerce-returns-refund-management-guide",
+    "title": "Managing Returns and Refunds in Ecommerce",
+    "excerpt": "Returns are part of selling online. A clear policy and a simple returns process protect your margins and keep customers coming back.",
+    "description": "How online stores in India can handle returns, exchanges and refunds: clear policies, a simple request flow, tracking, and features your store needs.",
+    "date": "2026-12-19",
+    "readTime": "6 min read",
+    "category": "Web Development",
+    "service": "web-development",
+    "image": "/blog-covers/ecommerce-returns-refund-management-guide.jpg",
+    "keywords": [
+      "ecommerce returns management",
+      "online store refund process",
+      "return and exchange policy India",
+      "ecommerce website features",
+      "ecommerce development Hyderabad"
+    ],
+    "takeaways": [
+      "A clear, easy-to-find returns policy builds trust before the customer buys.",
+      "Let customers request returns or exchanges online instead of chasing them over calls and messages.",
+      "Track every return from request to pickup, inspection and refund so nothing gets lost.",
+      "Offering exchanges or store credit can keep revenue that a refund would lose.",
+      "Return reasons are valuable data for fixing product pages, sizing and packaging."
+    ],
+    "content": [
+      "## Who this is for\nOwners and operations teams of online stores, from small D2C brands to growing retailers, who handle returns manually and want a cleaner process.",
+      "## Start with a clear policy\nWrite down what can be returned, the time window, the condition items must be in, and which items are not returnable. Say how refunds are paid and roughly how long they take. Put the policy on product pages, the cart and the order confirmation, not only in the footer.",
+      "## A simple returns flow\n- Customer opens their order and selects the items to return\n- They choose a reason and add photos if needed\n- They pick a refund, exchange or store credit\n- The store approves or rejects with a clear message\n- Pickup or drop-off is arranged\n- The item is inspected and the refund or exchange is processed\n- The customer gets an update at each step",
+      "## Refunds, exchanges and store credit\nRefunds return money to the original payment method. Exchanges swap for a different size or colour. Store credit lets the customer buy something else later. Offering exchanges and credit alongside refunds can keep more revenue in the business while still being fair.",
+      "## Features your store needs\n- Return requests from the customer account or order page\n- Rules by product or category, such as non-returnable items\n- Status tracking for the team and the customer\n- Email or SMS updates at each step\n- Connection to your courier for reverse pickup\n- Refund handling linked to your payment gateway\n- Reports on return rates and reasons",
+      "## Learn from return reasons\nIf many people return an item for size, improve the size guide. If items arrive damaged, review packaging. If customers say the product looked different, update photos and descriptions. Return data is one of the best sources of product feedback you have.",
+      "## Keep it fair for both sides\nA generous policy builds trust, but checks such as photos, inspection on receipt and clear windows help reduce misuse. Be consistent so customers and your team know what to expect.",
+      "## How Abhivorn helps\nAbhivorn builds ecommerce websites and custom store features for businesses in Hyderabad and across India. We can add a self-service returns flow, connect it to your courier and payment gateway, and give your team a simple dashboard to track every return."
+    ],
+    "faqs": [
+      {
+        "question": "Does every online store need a returns policy?",
+        "answer": "Yes. A clear, visible policy sets expectations and builds trust, even if some items are not returnable."
+      },
+      {
+        "question": "Can customers request returns on the website themselves?",
+        "answer": "Yes. A self-service returns flow lets customers pick items, give a reason and choose a refund or exchange without calling."
+      },
+      {
+        "question": "Should I offer refunds or store credit?",
+        "answer": "Many stores offer both and let the customer choose. Store credit and exchanges help keep revenue in the business."
+      },
+      {
+        "question": "How can I reduce returns?",
+        "answer": "Improve product photos, descriptions and size guides, and review packaging. Return reasons show what to fix first."
+      }
+    ]
+  },
+  {
     "slug": "social-media-marketing-small-business-india",
     "title": "Social Media Marketing for Small Businesses",
     "excerpt": "Posting every day without a plan rarely brings customers. Here is a simple, sustainable way for small businesses to use social media to get enquiries.",
